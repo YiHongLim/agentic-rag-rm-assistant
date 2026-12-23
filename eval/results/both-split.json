@@ -1,0 +1,74 @@
+{
+  "mode": "split",
+  "summary": {
+    "sql_part": "7/7",
+    "docs_part": "7/7",
+    "both_parts": "7/7",
+    "avg_seconds": 7.8
+  },
+  "records": [
+    {
+      "id": "b01",
+      "question": "Which clients hold the KAF Bond Fund, and what is its minimum initial investment?",
+      "sql_ok": true,
+      "docs_ok": true,
+      "sql_text": "client_id | client_name | instrument_name\n2 | Client Birch | KAF Bond Fund\n4 | Client Dahlia | KAF Bond Fund\n5 | Client Elm | KAF Bond Fund\n7 | Client Ginkgo | KAF Bond Fund\n8 | Client Hazel | KAF Bon",
+      "docs_text": "The minimum initial investment for the KAF Bond Fund is RM1,000.00 [1].",
+      "seconds": 7.88
+    },
+    {
+      "id": "b02",
+      "question": "How many clients hold the KAF Bond Fund, and what is its annual management fee?",
+      "sql_ok": true,
+      "docs_ok": true,
+      "sql_text": "client_count\n11",
+      "docs_text": "The annual management fee of the KAF Bond Fund is 0.40% per annum of Net Asset Value (NAV) [1].",
+      "seconds": 7.75
+    },
+    {
+      "id": "b03",
+      "question": "What is the total market value of our clients' holdings in the KAF Bond Fund, and what is that fund's minimum initial investment?",
+      "sql_ok": true,
+      "docs_ok": true,
+      "sql_text": "total_market_value\n4,130,000.00",
+      "docs_text": "The minimum initial investment of the KAF Bond Fund is RM1,000.00 [1].",
+      "seconds": 7.27
+    },
+    {
+      "id": "b04",
+      "question": "Which client has the largest holding in the Amova Singapore Dividend Equity Fund, and what is the fund's management fee?",
+      "sql_ok": true,
+      "docs_ok": true,
+      "sql_text": "client_name | total_holding\nClient Hazel | 1,289,000.00",
+      "docs_text": "The management fee of the Amova Singapore Dividend Equity Fund is 1.25% per annum [1].",
+      "seconds": 8.91
+    },
+    {
+      "id": "b05",
+      "question": "How many clients hold the Amova Singapore Dividend Equity Fund, and what management fee does it charge?",
+      "sql_ok": true,
+      "docs_ok": true,
+      "sql_text": "client_count\n15",
+      "docs_text": "The Amova Singapore Dividend Equity Fund charges a management fee of 1.25% per annum [1].",
+      "seconds": 7.69
+    },
+    {
+      "id": "b06",
+      "question": "What is the total value held in the Principal Global Multi Asset Income Fund, and what is its management fee?",
+      "sql_ok": true,
+      "docs_ok": true,
+      "sql_text": "total_value\n6,630,000.00",
+      "docs_text": "The management fee of the Principal Global Multi Asset Income Fund is up to 1.80% per annum of the NAV of the Fund [1].",
+      "seconds": 7.64
+    },
+    {
+      "id": "b07",
+      "question": "Which client holds the most of the Principal Global Multi Asset Income Fund, and what is the fund's management fee?",
+      "sql_ok": true,
+      "docs_ok": true,
+      "sql_text": "client_name | total_aum\nClient Rowan | 1,270,000.00",
+      "docs_text": "The management fee of the Principal Global Multi Asset Income Fund is up to 1.80% per annum of the NAV of the Fund [1].",
+      "seconds": 7.46
+    }
+  ]
+}

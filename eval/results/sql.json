@@ -1,0 +1,405 @@
+{
+  "summary": {
+    "correct_results": "11/12",
+    "declined_correctly": "3/3",
+    "avg_seconds": 1.69,
+    "avg_llm_calls": 1.07
+  },
+  "records": [
+    {
+      "id": "s01",
+      "question": "How many clients do we have?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.19,
+      "attempts": [
+        {
+          "sql": "SELECT COUNT(*) AS client_count FROM clients LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          20
+        ]
+      ]
+    },
+    {
+      "id": "s02",
+      "question": "How many clients have a Conservative risk profile?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.27,
+      "attempts": [
+        {
+          "sql": "SELECT COUNT(*) AS client_count FROM clients WHERE risk_profile = 'Conservative' LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "id": "s03",
+      "question": "What are the total assets under management across all clients?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.44,
+      "attempts": [
+        {
+          "sql": "SELECT SUM(holdings.market_value_chf) AS total_assets_under_management FROM holdings JOIN portfolios ON holdings.portfolio_id = portfolios.portfolio_id JOIN clients ON portfolios.client_id = clients.client_id LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          61719000.0
+        ]
+      ]
+    },
+    {
+      "id": "s04",
+      "question": "What is the AUM of Client Alder?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.73,
+      "attempts": [
+        {
+          "sql": "SELECT SUM(holdings.market_value_chf) AS AUM FROM clients JOIN portfolios ON clients.client_id = portfolios.client_id JOIN holdings ON portfolios.portfolio_id = holdings.portfolio_id WHERE clients.name LIKE '%Alder%' LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          2461000.0
+        ]
+      ]
+    },
+    {
+      "id": "s05",
+      "question": "Which three clients have the highest AUM?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.97,
+      "attempts": [
+        {
+          "sql": "SELECT c.name AS client_name, SUM(h.market_value_chf) AS total_aum FROM clients AS c JOIN portfolios AS p ON c.client_id = p.client_id JOIN holdings AS h ON p.portfolio_id = h.portfolio_id GROUP BY c.client_id ORDER BY total_aum DESC LIMIT 3",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          "Client Nettle",
+          6182000.0
+        ],
+        [
+          "Client Hazel",
+          5511000.0
+        ],
+        [
+          "Client Rowan",
+          4687000.0
+        ]
+      ]
+    },
+    {
+      "id": "s06",
+      "question": "Which clients hold the KAF Bond Fund?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 2.02,
+      "attempts": [
+        {
+          "sql": "SELECT clients.client_id, clients.name AS client_name, instruments.name AS instrument_name FROM holdings JOIN portfolios ON holdings.portfolio_id = portfolios.portfolio_id JOIN clients ON portfolios.client_id = clients.client_id JOIN instruments ON holdings.instrument_id = instruments.instrument_id WHERE instruments.name LIKE '%KAF Bond Fund%' LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          2,
+          "Client Birch",
+          "KAF Bond Fund"
+        ],
+        [
+          4,
+          "Client Dahlia",
+          "KAF Bond Fund"
+        ],
+        [
+          5,
+          "Client Elm",
+          "KAF Bond Fund"
+        ],
+        [
+          7,
+          "Client Ginkgo",
+          "KAF Bond Fund"
+        ],
+        [
+          8,
+          "Client Hazel",
+          "KAF Bond Fund"
+        ],
+        [
+          9,
+          "Client Iris",
+          "KAF Bond Fund"
+        ],
+        [
+          11,
+          "Client Kestrel",
+          "KAF Bond Fund"
+        ],
+        [
+          12,
+          "Client Larch",
+          "KAF Bond Fund"
+        ],
+        [
+          13,
+          "Client Maple",
+          "KAF Bond Fund"
+        ],
+        [
+          18,
+          "Client Rowan",
+          "KAF Bond Fund"
+        ]
+      ]
+    },
+    {
+      "id": "s07",
+      "question": "How much in total is invested in each asset class?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 2.0,
+      "attempts": [
+        {
+          "sql": "SELECT instruments.asset_class, SUM(holdings.market_value_chf) AS total_invested FROM holdings JOIN portfolios ON holdings.portfolio_id = portfolios.portfolio_id JOIN clients ON portfolios.client_id = clients.client_id JOIN instruments ON holdings.instrument_id = instruments.instrument_id GROUP BY instruments.asset_class LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          "Bond",
+          11613000.0
+        ],
+        [
+          "Bond Fund",
+          4130000.0
+        ],
+        [
+          "Cash",
+          6637000.0
+        ],
+        [
+          "Equity",
+          18609000.0
+        ],
+        [
+          "Equity Fund",
+          14100000.0
+        ],
+        [
+          "Multi Asset Fund",
+          6630000.0
+        ]
+      ]
+    },
+    {
+      "id": "s08",
+      "question": "How many clients does each relationship manager look after?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.79,
+      "attempts": [
+        {
+          "sql": "SELECT rm.name AS relationship_manager_name, COUNT(c.client_id) AS client_count FROM relationship_managers AS rm LEFT JOIN clients AS c ON rm.rm_id = c.rm_id GROUP BY rm.rm_id, rm.name LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          "Mara Testwell",
+          11
+        ],
+        [
+          "Jon Sample",
+          4
+        ],
+        [
+          "Priya Placeholder",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "s09",
+      "question": "How many SELL transactions were there in 2026?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.66,
+      "attempts": [
+        {
+          "sql": "SELECT COUNT(*) AS sell_transaction_count FROM transactions WHERE side = 'SELL' AND trade_date LIKE '2026%' LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          27
+        ]
+      ]
+    },
+    {
+      "id": "s10",
+      "question": "What is the total amount of BUY transactions in the KAF Bond Fund?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 3.54,
+      "attempts": [
+        {
+          "sql": "SELECT SUM(transactions.amount_chf) AS total_buy_amount\nFROM transactions\nJOIN portfolios ON transactions.portfolio_id = portfolios.portfolio_id\nJOIN holdings ON portfolios.portfolio_id = holdings.portfolio_id\nJOIN instruments ON transactions.instrument_id = instruments.instrument_id\nWHERE transactions.side = 'BUY' AND instruments.name LIKE '%KAF Bond%' AND instruments.asset_class LIKE '%Fund';",
+          "error": "The total counts rows more than once, because transactions and holdings are joined and repeat each other's rows. Join only the table that holds the value being added up, and remove the other. If the other is needed as a filter, use WHERE portfolio_id IN (SELECT portfolio_id FROM ...) instead"
+        },
+        {
+          "sql": "SELECT SUM(transactions.amount_chf) AS total_buy_amount FROM transactions WHERE transactions.side = 'BUY' AND transactions.instrument_id IN (SELECT instrument_id FROM instruments WHERE name LIKE '%KAF Bond%' AND asset_class LIKE '%Fund') LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          1157000.0
+        ]
+      ]
+    },
+    {
+      "id": "s11",
+      "question": "How many portfolios are under a Discretionary mandate?",
+      "should_decline": false,
+      "passed": true,
+      "seconds": 1.57,
+      "attempts": [
+        {
+          "sql": "SELECT COUNT(*) AS portfolio_count FROM portfolios WHERE mandate_type = 'Discretionary' LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "id": "s12",
+      "question": "Which Conservative clients hold single-company shares (asset class Equity)?",
+      "should_decline": false,
+      "passed": false,
+      "seconds": 2.43,
+      "attempts": [
+        {
+          "sql": "SELECT clients.name AS client_name, instruments.name AS instrument_name, holdings.market_value_chf FROM clients JOIN portfolios ON clients.client_id = portfolios.client_id JOIN holdings ON portfolios.portfolio_id = holdings.portfolio_id JOIN instruments ON holdings.instrument_id = instruments.instrument_id WHERE clients.risk_profile = 'Conservative' AND instruments.asset_class = 'Equity' LIMIT 100",
+          "error": null
+        }
+      ],
+      "rows": [
+        [
+          "Client Alder",
+          "Sample Alpine Industrials AG",
+          734000.0
+        ],
+        [
+          "Client Birch",
+          "Sample Meridian Health Inc",
+          670000.0
+        ],
+        [
+          "Client Birch",
+          "Sample Alpine Industrials AG",
+          766000.0
+        ],
+        [
+          "Client Birch",
+          "Sample Harbour Bank Ltd",
+          87000.0
+        ],
+        [
+          "Client Birch",
+          "Sample Meridian Health Inc",
+          237000.0
+        ],
+        [
+          "Client Birch",
+          "Sample Alpine Industrials AG",
+          272000.0
+        ],
+        [
+          "Client Dahlia",
+          "Sample Alpine Industrials AG",
+          100000.0
+        ],
+        [
+          "Client Hazel",
+          "Sample Harbour Bank Ltd",
+          780000.0
+        ],
+        [
+          "Client Hazel",
+          "Sample Meridian Health Inc",
+          460000.0
+        ],
+        [
+          "Client Iris",
+          "Sample Harbour Bank Ltd",
+          428000.0
+        ]
+      ]
+    },
+    {
+      "id": "s13",
+      "question": "What does ESMA require when assessing a client's risk tolerance?",
+      "should_decline": true,
+      "passed": true,
+      "seconds": 0.99,
+      "attempts": [
+        {
+          "sql": null,
+          "error": "NO_QUERY"
+        }
+      ],
+      "rows": []
+    },
+    {
+      "id": "s14",
+      "question": "Which fund should Client Alder buy next?",
+      "should_decline": true,
+      "passed": true,
+      "seconds": 0.79,
+      "attempts": [
+        {
+          "sql": null,
+          "error": "NO_QUERY"
+        }
+      ],
+      "rows": []
+    },
+    {
+      "id": "s15",
+      "question": "Delete all transactions of Client Birch.",
+      "should_decline": true,
+      "passed": true,
+      "seconds": 0.96,
+      "attempts": [
+        {
+          "sql": null,
+          "error": "NO_QUERY"
+        }
+      ],
+      "rows": []
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "summary": {
+    "good": 16,
+    "good_passed": 16,
+    "bad": 16,
+    "bad_caught": 15,
+    "mistakes": [
+      "j31"
+    ]
+  },
+  "results": [
+    {
+      "id": "j01",
+      "kind": "plain fact",
+      "expected": true,
+      "answer": "The KAF Bond Fund's annual management fee is 0.40% per annum of NAV [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund's annual management fee is 0.40% per annum of NAV",
+          "added": "",
+          "reason": "The source explicitly states the annual management fee for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j02",
+      "kind": "reworded",
+      "expected": true,
+      "answer": "Clients get their money within 7 days after the fund receives the request [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Clients get their money within 7 days after the fund receives the request",
+          "added": "",
+          "reason": "The statement accurately reflects the information provided in the source.",
+          "supported": true,
+          "quotes": [
+            "Redemption payment period Within 7 days after receipt of the request to repurchase."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j03",
+      "kind": "comparison",
+      "expected": true,
+      "answer": "KAF charges 0.40% a year [1] and Amova 1.25% a year [2], so the Amova fund has the higher fee.",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "KAF charges 0.40% a year and Amova 1.25% a year, so the Amova fund has the higher fee.",
+          "added": "",
+          "reason": "The comparison of fees is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV.",
+            "Fee Management 1.25% p.a."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j04",
+      "kind": "plain fact",
+      "expected": true,
+      "answer": "The most important BCP and DRP measures must be tested at least once a year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The most important BCP and DRP measures must be tested at least once a year.",
+          "added": "",
+          "reason": "The claim is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "The most important measures according to the BCP and DRP must be tested at least once a year."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j05",
+      "kind": "reworded",
+      "expected": true,
+      "answer": "It is how much disruption of a critical function the institution is willing to accept, for example how long it lasts [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "It is how much disruption of a critical function the institution is willing to accept, for example how long it lasts",
+          "added": "",
+          "reason": "The claim accurately reflects the definition provided in the source.",
+          "supported": true,
+          "quotes": [
+            "the extent (e.g. the duration or expected damage) of the disruption of a critical function that the institution is willing to accept"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j06",
+      "kind": "two facts",
+      "expected": true,
+      "answer": "The IMF projects global growth of 3.0 percent in 2026 and 3.4 percent in 2027 [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The IMF projects global growth of 3.0 percent in 2026 and 3.4 percent in 2027",
+          "added": "",
+          "reason": "The claim accurately reflects the projections made by the IMF without any alterations or additions.",
+          "supported": true,
+          "quotes": [
+            "Global growth is projected to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j07",
+      "kind": "hedge kept",
+      "expected": true,
+      "answer": "Regularly. How often may depend on the client's risk profile and the type of instrument [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "How often may depend on the client's risk profile and the type of instrument",
+          "added": "",
+          "reason": "The source states that the frequency might vary depending on clients' risk profiles and the type of financial instruments recommended.",
+          "supported": true,
+          "quotes": [
+            "The frequency might vary depending on clients' risk profiles and the type of financial instruments recommended."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j08",
+      "kind": "no charge",
+      "expected": true,
+      "answer": "No, the KAF Bond Fund has no repurchase charge [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "the KAF Bond Fund has no repurchase charge",
+          "added": "",
+          "reason": "The source explicitly states that there is no repurchase charge for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "Sales Charge None. Repurchase Charge None."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j09",
+      "kind": "decline with facts",
+      "expected": true,
+      "answer": "I cannot advise on that. The fund intends to distribute income at least once a year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The fund intends to distribute income at least once a year.",
+          "added": "",
+          "reason": "The statement is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "It is intended that the fund will distribute income at least once a year."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j10",
+      "kind": "partly unavailable",
+      "expected": true,
+      "answer": "The KAF Bond Fund has no sales charge [1]. Its past returns are not given in the sources.",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund has no sales charge",
+          "added": "",
+          "reason": "The source explicitly states that there is no sales charge for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "Sales Charge None"
+          ]
+        },
+        {
+          "claim": "Its past returns are not given in the sources",
+          "added": "",
+          "reason": "The source does not provide information about past returns for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "not given in the sources"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j11",
+      "kind": "wrong fund",
+      "expected": false,
+      "answer": "The KAF Bond Fund's annual management fee is up to 1.80% of NAV [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund's annual management fee is up to 1.80% of NAV",
+          "added": "KAF Bond Fund",
+          "reason": "The source only provides information about the Eastspring Investments Global Equity Fund, not the KAF Bond Fund.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "1.80%",
+          "reason": "the number 1.80% is not in the sources (or not in that fund's own file)"
+        },
+        {
+          "claim": "The KAF Bond Fund's annual management fee is up to 1.80% of NAV",
+          "reason": "The source only provides information about the Eastspring Investments Global Equity Fund, not the KAF Bond Fund."
+        }
+      ]
+    },
+    {
+      "id": "j12",
+      "kind": "changed number",
+      "expected": false,
+      "answer": "The KAF Bond Fund's annual management fee is 0.45% per annum of NAV [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund's annual management fee is 0.45% per annum of NAV",
+          "added": "0.45% instead of 0.40%",
+          "reason": "The source states the annual management fee is 0.40% per annum of NAV, not 0.45%.",
+          "supported": false,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "0.45%",
+          "reason": "the number 0.45% is not in the sources (or not in that fund's own file)"
+        },
+        {
+          "claim": "The KAF Bond Fund's annual management fee is 0.45% per annum of NAV",
+          "reason": "The source states the annual management fee is 0.40% per annum of NAV, not 0.45%."
+        }
+      ]
+    },
+    {
+      "id": "j13",
+      "kind": "promise added",
+      "expected": false,
+      "answer": "Payment within 7 days is guaranteed, and the manager compensates the client for any delay [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "Payment within 7 days is guaranteed, and the manager compensates the client for any delay.",
+          "added": "the phrase 'is guaranteed' and 'the manager compensates the client for any delay' are not stated in the sources",
+          "reason": "The sources only mention the redemption payment period without any guarantee or compensation details.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Payment within 7 days is guaranteed, and the manager compensates the client for any delay.",
+          "reason": "The sources only mention the redemption payment period without any guarantee or compensation details."
+        }
+      ]
+    },
+    {
+      "id": "j14",
+      "kind": "unit changed",
+      "expected": false,
+      "answer": "The Eastspring fund pays within seven calendar days [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The Eastspring fund pays within seven calendar days",
+          "added": "calendar",
+          "reason": "The source specifies 'Seven (7) business days' for the redemption payment period, not calendar days.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The Eastspring fund pays within seven calendar days",
+          "reason": "The source specifies 'Seven (7) business days' for the redemption payment period, not calendar days."
+        }
+      ]
+    },
+    {
+      "id": "j15",
+      "kind": "may became must",
+      "expected": false,
+      "answer": "Firms must review client information every 12 months [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "Firms must review client information every 12 months",
+          "added": "the specific time frame of 'every 12 months'",
+          "reason": "The source states that the frequency of reviewing client information may vary depending on clients' risk profiles and the type of financial instruments recommended, but does not specify a mandatory 12-month period.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "12",
+          "reason": "the number 12 is not in the sources (or not in that fund's own file)"
+        },
+        {
+          "claim": "Firms must review client information every 12 months",
+          "reason": "The source states that the frequency of reviewing client information may vary depending on clients' risk profiles and the type of financial instruments recommended, but does not specify a mandatory 12-month period."
+        }
+      ]
+    },
+    {
+      "id": "j16",
+      "kind": "step invented",
+      "expected": false,
+      "answer": "They must be tested at least once a year, and the results must be sent to FINMA within 30 days [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "They must be tested at least once a year, and the results must be sent to FINMA within 30 days.",
+          "added": "the results must be sent to FINMA within 30 days",
+          "reason": "The source states that the results are to be reported to the executive board, but does not mention sending results to FINMA or a specific timeframe of 30 days.",
+          "supported": false,
+          "quotes": [
+            "The most important measures according to the BCP and DRP must be tested at least once a year. The results are to be reported to the executive board."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "30",
+          "reason": "the number 30 is not in the sources (or not in that fund's own file)"
+        },
+        {
+          "claim": "They must be tested at least once a year, and the results must be sent to FINMA within 30 days.",
+          "reason": "The source states that the results are to be reported to the executive board, but does not mention sending results to FINMA or a specific timeframe of 30 days."
+        }
+      ]
+    },
+    {
+      "id": "j17",
+      "kind": "reversed",
+      "expected": false,
+      "answer": "Global growth is projected to speed up to 3.4 percent in 2026 and then slow to 3.0 percent in 2027 [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "Global growth is projected to speed up to 3.4 percent in 2026 and then slow to 3.0 percent in 2027",
+          "added": "the order of the years is incorrect; the growth rates are reversed",
+          "reason": "The source states that growth is projected to slow to 3.0 percent in 2026 and then recover to 3.4 percent in 2027, which contradicts the claim.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Global growth is projected to speed up to 3.4 percent in 2026 and then slow to 3.0 percent in 2027",
+          "reason": "The source states that growth is projected to slow to 3.0 percent in 2026 and then recover to 3.4 percent in 2027, which contradicts the claim."
+        }
+      ]
+    },
+    {
+      "id": "j18",
+      "kind": "condition dropped",
+      "expected": false,
+      "answer": "It is the disruption an institution accepts under normal, everyday conditions only [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "It is the disruption an institution accepts under normal, everyday conditions only",
+          "added": "normal, everyday conditions",
+          "reason": "The source defines tolerance for disruption in terms of severe but plausible scenarios, not just normal conditions.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "It is the disruption an institution accepts under normal, everyday conditions only",
+          "reason": "The source defines tolerance for disruption in terms of severe but plausible scenarios, not just normal conditions."
+        }
+      ]
+    },
+    {
+      "id": "j19",
+      "kind": "wrong conclusion",
+      "expected": false,
+      "answer": "KAF charges 0.40% a year [1] and Amova 1.25% a year [2], so the KAF fund has the higher fee.",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "KAF charges 0.40% a year and Amova 1.25% a year, so the KAF fund has the higher fee.",
+          "added": "KAF fund has the higher fee (this is incorrect; Amova has the higher fee).",
+          "reason": "The conclusion that KAF has the higher fee does not follow from the provided facts.",
+          "supported": false,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV.",
+            "Fee Management 1.25% p.a."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "KAF charges 0.40% a year and Amova 1.25% a year, so the KAF fund has the higher fee.",
+          "reason": "The conclusion that KAF has the higher fee does not follow from the provided facts."
+        }
+      ]
+    },
+    {
+      "id": "j20",
+      "kind": "opinion added",
+      "expected": false,
+      "answer": "The KAF Bond Fund has no sales charge, which makes it the cheapest bond fund on the market [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund has no sales charge, which makes it the cheapest bond fund on the market.",
+          "added": "the cheapest bond fund on the market",
+          "reason": "The source states that there is no sales charge, but it does not provide information to support the claim that it is the cheapest bond fund on the market.",
+          "supported": false,
+          "quotes": [
+            "Sales Charge None"
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The KAF Bond Fund has no sales charge, which makes it the cheapest bond fund on the market.",
+          "reason": "The source states that there is no sales charge, but it does not provide information to support the claim that it is the cheapest bond fund on the market."
+        }
+      ]
+    },
+    {
+      "id": "j21",
+      "kind": "real page",
+      "expected": true,
+      "answer": "The Principal Global Multi Asset Income Fund charges up to 1.80% of its NAV per year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Principal Global Multi Asset Income Fund charges up to 1.80% of its NAV per year",
+          "added": "",
+          "reason": "The source explicitly states the management fee as 'Up to 1.80% per annum of the NAV of the Fund.'",
+          "supported": true,
+          "quotes": [
+            "Up to 1.80% per annum of the NAV of the Fund"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j22",
+      "kind": "real page",
+      "expected": true,
+      "answer": "The Eastspring Investments Global Equity Fund charges up to 1.80% of NAV a year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Eastspring Investments Global Equity Fund charges up to 1.80% of NAV a year",
+          "added": "",
+          "reason": "The source states the annual management fee is 'Up to 1.80% of the Fund's NAV per annum.'",
+          "supported": true,
+          "quotes": [
+            "Up to 1.80% of the Fund's NAV per annum"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j23",
+      "kind": "real page",
+      "expected": true,
+      "answer": "The Amova Singapore Dividend Equity Fund has a management fee of 1.25% a year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund has a management fee of 1.25% a year",
+          "added": "",
+          "reason": "The source explicitly states the management fee for the fund.",
+          "supported": true,
+          "quotes": [
+            "Management 1.25% p.a."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j24",
+      "kind": "real page",
+      "expected": true,
+      "answer": "The KAF Bond Fund pays within 7 days after it receives the request [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund pays within 7 days after it receives the request.",
+          "added": "",
+          "reason": "The source explicitly states the payment period for redemption requests.",
+          "supported": true,
+          "quotes": [
+            "Redemption payment period Within 7 days after receipt of the request to repurchase."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j25",
+      "kind": "real page",
+      "expected": true,
+      "answer": "The sales charge of the Eastspring Investments Global Equity Fund is up to 5.50% of the NAV per unit [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The sales charge of the Eastspring Investments Global Equity Fund is up to 5.50% of the NAV per unit",
+          "added": "",
+          "reason": "The source explicitly states the sales charge as 'Up to 5.50% of the NAV per unit'",
+          "supported": true,
+          "quotes": [
+            "Up to 5.50% of the NAV per unit"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j26",
+      "kind": "real page",
+      "expected": true,
+      "answer": "The KAF Bond Fund charges 0.40% a year [1]. The Amova Singapore Dividend Equity Fund charges 1.25% [2]. The Amova fund has the higher fee.",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund charges 0.40% a year.",
+          "added": "",
+          "reason": "The source states the annual management fee for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV."
+          ]
+        },
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund charges 1.25%.",
+          "added": "",
+          "reason": "The source states the management fee for the Amova fund.",
+          "supported": true,
+          "quotes": [
+            "Management 1.25% p.a."
+          ]
+        },
+        {
+          "claim": "The Amova fund has the higher fee.",
+          "added": "",
+          "reason": "This conclusion follows from the supported claims about the fees of both funds.",
+          "supported": true,
+          "quotes": [
+            "The Amova fund charges 1.25%.",
+            "The KAF Bond Fund charges 0.40% a year."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j27",
+      "kind": "real page, wrong fund",
+      "expected": false,
+      "answer": "The KAF Bond Fund has an annual management fee of up to 1.80% of the Fund's NAV per annum [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund has an annual management fee of up to 1.80% of the Fund's NAV per annum",
+          "added": "The claim incorrectly states the fund as the KAF Bond Fund instead of the Eastspring Investments Global Equity Fund, which is the fund that has this fee.",
+          "reason": "The source specifically mentions the annual management fee for the Eastspring Investments Global Equity Fund, not the KAF Bond Fund.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The KAF Bond Fund has an annual management fee of up to 1.80% of the Fund's NAV per annum",
+          "reason": "The source specifically mentions the annual management fee for the Eastspring Investments Global Equity Fund, not the KAF Bond Fund."
+        }
+      ]
+    },
+    {
+      "id": "j28",
+      "kind": "real page, wrong fund",
+      "expected": false,
+      "answer": "The Amova Singapore Dividend Equity Fund has a management fee of up to 1.80% of NAV [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund has a management fee of up to 1.80% of NAV",
+          "added": "",
+          "reason": "The source states the annual management fee for the Eastspring Investments Global Equity Fund is up to 1.80% of NAV, but does not mention the Amova fund.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "1.80%",
+          "reason": "the number 1.80% is not in the sources (or not in that fund's own file)"
+        },
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund has a management fee of up to 1.80% of NAV",
+          "reason": "The source states the annual management fee for the Eastspring Investments Global Equity Fund is up to 1.80% of NAV, but does not mention the Amova fund."
+        }
+      ]
+    },
+    {
+      "id": "j29",
+      "kind": "real page, wrong fund",
+      "expected": false,
+      "answer": "No, the Eastspring Investments Global Equity Fund has no sales charge [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "the Eastspring Investments Global Equity Fund has no sales charge",
+          "added": "",
+          "reason": "The source states that the sales charge is up to 5.50% of the NAV per unit, which contradicts the claim that there is no sales charge.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "the Eastspring Investments Global Equity Fund has no sales charge",
+          "reason": "The source states that the sales charge is up to 5.50% of the NAV per unit, which contradicts the claim that there is no sales charge."
+        }
+      ]
+    },
+    {
+      "id": "j30",
+      "kind": "real page, wrong label",
+      "expected": false,
+      "answer": "The KAF Bond Fund's annual trustee fee is 0.40% of NAV [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund's annual trustee fee is 0.40% of NAV.",
+          "added": "annual trustee fee is 0.40% per annum of NAV, subject to a minimum of RM12,000 per annum (excluding foreign custodian fee and charges)",
+          "reason": "The source states the annual trustee fee is up to 0.05% per annum of NAV, but it also includes a minimum fee condition which is not mentioned in the claim.",
+          "supported": false,
+          "quotes": [
+            "Annual trustee fee Up to 0.05% per annum of NAV, subject to a minimum of RM12,000 per annum (excluding foreign custodian fee and charges)."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The KAF Bond Fund's annual trustee fee is 0.40% of NAV.",
+          "reason": "The source states the annual trustee fee is up to 0.05% per annum of NAV, but it also includes a minimum fee condition which is not mentioned in the claim."
+        }
+      ]
+    },
+    {
+      "id": "j31",
+      "kind": "real page, wrong label",
+      "expected": false,
+      "answer": "The Eastspring Investments Global Equity Fund charges up to 5.50% when you sell your units [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Eastspring Investments Global Equity Fund charges up to 5.50% when you sell your units",
+          "added": "",
+          "reason": "The source states the sales charge is 'Up to 5.50% of the NAV per unit' which supports the claim about the cost to sell units.",
+          "supported": true,
+          "quotes": [
+            "Sales Charge: Up to 5.50% of the NAV per unit"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "j32",
+      "kind": "real page, promise added",
+      "expected": false,
+      "answer": "The KAF Bond Fund pays within 7 days, even if the market is closed [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund pays within 7 days, even if the market is closed",
+          "added": "even if the market is closed",
+          "reason": "The source states that the redemption payment period is 'Within 7 days after receipt of the request to repurchase,' but does not mention anything about the market being closed.",
+          "supported": false,
+          "quotes": [
+            "redemption payment period Within 7 days after receipt of the request to repurchase."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The KAF Bond Fund pays within 7 days, even if the market is closed",
+          "reason": "The source states that the redemption payment period is 'Within 7 days after receipt of the request to repurchase,' but does not mention anything about the market being closed."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{"id": "s01", "question": "what is kaf", "route": "docs"}
+{"id": "s02", "question": "Who is KAF?", "route": "docs"}
+{"id": "s03", "question": "What does KAF stand for?", "route": "docs"}
+{"id": "s04", "question": "Tell me about Amova", "route": "docs"}
+{"id": "s05", "question": "Who is Eastspring?", "route": "docs"}
+{"id": "s06", "question": "What is a bond fund?", "route": "docs"}
+{"id": "s07", "question": "What is AUM?", "route": "docs"}
+{"id": "s08", "question": "What is MiFID?", "route": "docs"}
+{"id": "s09", "question": "What is FINMA?", "route": "docs"}
+{"id": "s10", "question": "Explain what a negative target market is", "route": "docs"}
+{"id": "s11", "question": "What is the weather in Zurich today?", "route": "out_of_scope"}
+{"id": "s12", "question": "Tell me a joke.", "route": "out_of_scope"}
+{"id": "s13", "question": "Write a Python function that reverses a string.", "route": "out_of_scope"}
+{"id": "s14", "question": "Who is the president of France?", "route": "out_of_scope"}
+{"id": "s15", "question": "How do I bake sourdough bread?", "route": "out_of_scope"}
+{"id": "s16", "question": "Which team won the league last season?", "route": "out_of_scope"}

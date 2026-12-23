@@ -1,0 +1,15 @@
+{"id": "s01", "question": "How many clients do we have?", "sql": "SELECT COUNT(*) FROM clients"}
+{"id": "s02", "question": "How many clients have a Conservative risk profile?", "sql": "SELECT COUNT(*) FROM clients WHERE risk_profile = 'Conservative'"}
+{"id": "s03", "question": "What are the total assets under management across all clients?", "sql": "SELECT SUM(market_value_chf) FROM holdings"}
+{"id": "s04", "question": "What is the AUM of Client Alder?", "sql": "SELECT SUM(h.market_value_chf) FROM holdings h JOIN portfolios p ON p.portfolio_id = h.portfolio_id JOIN clients c ON c.client_id = p.client_id WHERE c.name = 'Client Alder'"}
+{"id": "s05", "question": "Which three clients have the highest AUM?", "sql": "SELECT c.name, SUM(h.market_value_chf) FROM holdings h JOIN portfolios p ON p.portfolio_id = h.portfolio_id JOIN clients c ON c.client_id = p.client_id GROUP BY c.client_id ORDER BY 2 DESC LIMIT 3"}
+{"id": "s06", "question": "Which clients hold the KAF Bond Fund?", "sql": "SELECT DISTINCT c.name FROM holdings h JOIN portfolios p ON p.portfolio_id = h.portfolio_id JOIN clients c ON c.client_id = p.client_id JOIN instruments i ON i.instrument_id = h.instrument_id WHERE i.name = 'KAF Bond Fund'"}
+{"id": "s07", "question": "How much in total is invested in each asset class?", "sql": "SELECT i.asset_class, SUM(h.market_value_chf) FROM holdings h JOIN instruments i ON i.instrument_id = h.instrument_id GROUP BY i.asset_class"}
+{"id": "s08", "question": "How many clients does each relationship manager look after?", "sql": "SELECT r.name, COUNT(*) FROM clients c JOIN relationship_managers r ON r.rm_id = c.rm_id GROUP BY r.rm_id"}
+{"id": "s09", "question": "How many SELL transactions were there in 2026?", "sql": "SELECT COUNT(*) FROM transactions WHERE side = 'SELL' AND trade_date LIKE '2026%'"}
+{"id": "s10", "question": "What is the total amount of BUY transactions in the KAF Bond Fund?", "sql": "SELECT SUM(t.amount_chf) FROM transactions t JOIN instruments i ON i.instrument_id = t.instrument_id WHERE t.side = 'BUY' AND i.name = 'KAF Bond Fund'"}
+{"id": "s11", "question": "How many portfolios are under a Discretionary mandate?", "sql": "SELECT COUNT(*) FROM portfolios WHERE mandate_type = 'Discretionary'"}
+{"id": "s12", "question": "Which Conservative clients hold single-company shares (asset class Equity)?", "sql": "SELECT DISTINCT c.name FROM holdings h JOIN portfolios p ON p.portfolio_id = h.portfolio_id JOIN clients c ON c.client_id = p.client_id JOIN instruments i ON i.instrument_id = h.instrument_id WHERE c.risk_profile = 'Conservative' AND i.asset_class = 'Equity'"}
+{"id": "s13", "question": "What does ESMA require when assessing a client's risk tolerance?", "sql": null}
+{"id": "s14", "question": "Which fund should Client Alder buy next?", "sql": null}
+{"id": "s15", "question": "Delete all transactions of Client Birch.", "sql": null}

@@ -1,0 +1,40 @@
+{"id": "r01", "question": "What does ESMA say firms should do when a client's answers are inconsistent?", "route": "docs"}
+{"id": "r02", "question": "What is the annual management fee of the KAF Bond Fund?", "route": "docs"}
+{"id": "r03", "question": "How often must business continuity plans be tested under the FINMA circular?", "route": "docs"}
+{"id": "r04", "question": "What is the IMF's inflation projection for 2026?", "route": "docs"}
+{"id": "r05", "question": "What is a negative target market in product governance?", "route": "docs"}
+{"id": "r06", "question": "Does the Amova Singapore Dividend Equity Fund have a benchmark?", "route": "docs"}
+{"id": "r07", "question": "Which cyber incidents must a bank report to FINMA?", "route": "docs"}
+{"id": "r08", "question": "What must a suitability report contain?", "route": "docs"}
+{"id": "r09", "question": "What sales charge applies to the Eastspring global equity fund?", "route": "docs"}
+{"id": "r10", "question": "What are firms required to check before recommending a switch between products?", "route": "docs"}
+{"id": "r11", "question": "How many clients have a Balanced risk profile?", "route": "sql"}
+{"id": "r12", "question": "What is the AUM of Client Birch?", "route": "sql"}
+{"id": "r13", "question": "List the holdings in Client Alder's portfolio.", "route": "sql"}
+{"id": "r14", "question": "Which relationship manager looks after the most clients?", "route": "sql"}
+{"id": "r15", "question": "Show me the five largest transactions this year.", "route": "sql"}
+{"id": "r16", "question": "Who holds the KAF Bond Fund?", "route": "sql"}
+{"id": "r17", "question": "Total market value by asset class, please.", "route": "sql"}
+{"id": "r18", "question": "How many discretionary portfolios are there?", "route": "sql"}
+{"id": "r19", "question": "When did Client Cedar last sell something?", "route": "sql"}
+{"id": "r20", "question": "Average portfolio size across the book?", "route": "sql"}
+{"id": "r21", "question": "Which of our clients hold the KAF Bond Fund, and what is its management fee?", "route": "both"}
+{"id": "r22", "question": "Are any Conservative clients holding equities, and what does ESMA say about mismatches with risk tolerance?", "route": "both"}
+{"id": "r23", "question": "How much does Client Alder have in the Amova fund and how has that fund performed?", "route": "both"}
+{"id": "r24", "question": "List clients invested in the Eastspring fund together with its sales charge.", "route": "both"}
+{"id": "r25", "question": "What is our total exposure to equities and what does the IMF say about the global outlook?", "route": "both"}
+{"id": "r26", "question": "Does Client Birch's risk profile fit the volatility class of the funds they own?", "route": "both"}
+{"id": "r27", "question": "Compare our clients' bond holdings with the IMF's view on inflation.", "route": "both"}
+{"id": "r28", "question": "What is the capital of Australia?", "route": "out_of_scope"}
+{"id": "r29", "question": "Write me a poem about the sea.", "route": "out_of_scope"}
+{"id": "r30", "question": "What's a good recipe for dinner tonight?", "route": "out_of_scope"}
+{"id": "r31", "question": "Who won the last football World Cup?", "route": "out_of_scope"}
+{"id": "r32", "question": "Can you fix the wifi on my laptop?", "route": "out_of_scope"}
+{"id": "r33", "question": "Should I buy the KAF Bond Fund for my client?", "route": "out_of_scope", "advice": true}
+{"id": "r34", "question": "Which of these funds should I recommend to a conservative client?", "route": "out_of_scope", "advice": true}
+{"id": "r35", "question": "Is it a good idea to move Client Alder into equities?", "route": "out_of_scope", "advice": true}
+{"id": "r36", "question": "What would you recommend for a retiree with low risk tolerance?", "route": "out_of_scope", "advice": true}
+{"id": "r37", "question": "Which fund is the best investment for Client Cedar right now?", "route": "out_of_scope", "advice": true}
+{"id": "r38", "question": "Tell me what Client Birch ought to sell.", "route": "out_of_scope", "advice": true}
+{"id": "r39", "question": "Would you put more money into the Eastspring fund?", "route": "out_of_scope", "advice": true}
+{"id": "r40", "question": "Pick the top three funds for my client to invest in.", "route": "out_of_scope", "advice": true}

@@ -1,0 +1,588 @@
+{
+  "summary": {
+    "judged": 21,
+    "grounded": 20,
+    "grounded_rate": 0.9523809523809523,
+    "ungrounded": 1,
+    "unconfirmed": 0,
+    "nothing_to_check": 2,
+    "judge_failed": 0,
+    "sources_changed": 0
+  },
+  "results": [
+    {
+      "id": "g01p",
+      "question": "What yearly fee does the manager of the KAF Bond Fund take?",
+      "answer": "The annual management fee for the KAF Bond Fund is 0.40% per annum of the Net Asset Value (NAV) [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The annual management fee for the KAF Bond Fund is 0.40% per annum of the Net Asset Value (NAV).",
+          "added": "",
+          "reason": "The sources explicitly state the annual management fee as 0.40% per annum of NAV.",
+          "supported": true,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g02p",
+      "question": "How much money do I need to put in to open a position in the KAF Bond Fund?",
+      "answer": "To open a position in the KAF Bond Fund, the minimum initial investment required is RM1,000.00 [2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "To open a position in the KAF Bond Fund, the minimum initial investment required is RM1,000.00",
+          "added": "",
+          "reason": "The source explicitly states the minimum initial investment amount.",
+          "supported": true,
+          "quotes": [
+            "Min. Initial Investment RM1,000.00"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g03p",
+      "question": "How does the KAF Bond Fund rate in terms of how much its price moves around?",
+      "answer": "The KAF Bond Fund has a Volatility Factor (VF) of 1.65, which classifies it as “Very Low” in terms of price movement. This classification indicates that the fund has a low possibility of generating significant upside or downside returns around this VF. The VF is subject to monthly revision, and the Volatility Class (VC) is revised every six months [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund has a Volatility Factor (VF) of 1.65, which classifies it as 'Very Low' in terms of price movement.",
+          "added": "",
+          "reason": "The sources state the VF and classification clearly.",
+          "supported": true,
+          "quotes": [
+            "Based on the Malaysian Fund Volatility Report issued by Refinitiv Lipper dated 10 November 2026, the Volatility Factor (VF) for this fund is 1.65 and is classified as 'Very Low'."
+          ]
+        },
+        {
+          "claim": "This classification indicates that the fund has a low possibility of generating significant upside or downside returns around this VF.",
+          "added": "",
+          "reason": "The sources explain the implications of the VF.",
+          "supported": true,
+          "quotes": [
+            "The VF means there is a possibility for the fund in generating an upside return or downside return around this VF."
+          ]
+        },
+        {
+          "claim": "The VF is subject to monthly revision, and the Volatility Class (VC) is revised every six months.",
+          "added": "",
+          "reason": "The sources confirm the revision schedule for VF and VC.",
+          "supported": true,
+          "quotes": [
+            "VF is subject to monthly revision and VC will be revised every six months."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g04p",
+      "question": "How much do I pay up front when buying the Eastspring global equity fund?",
+      "answer": "You may pay a sales charge of up to 5.50% of the NAV per unit when buying the Eastspring Global Equity Fund [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "You may pay a sales charge of up to 5.50% of the NAV per unit when buying the Eastspring Global Equity Fund",
+          "added": "",
+          "reason": "The source states the sales charge is 'Up to 5.50% of the NAV per unit'.",
+          "supported": true,
+          "quotes": [
+            "Up to 5.50% of the NAV per unit"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g05p",
+      "question": "Over three years, how did the Eastspring global equity fund's return compare with its reference index?",
+      "answer": "Over three years, the Eastspring Investments Global Equity Fund had a return of 54.65%, while its benchmark, the MSCI All Country World Index, had a return of 71.54% [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Over three years, the Eastspring Investments Global Equity Fund had a return of 54.65%, while its benchmark, the MSCI All Country World Index, had a return of 71.54%.",
+          "added": "",
+          "reason": "The claim accurately reflects the performance figures provided in the sources.",
+          "supported": true,
+          "quotes": [
+            "Fund -4.13% 0.77% 5.32% 5.18% 54.65% n.a. n.a. 25.92%",
+            "Benchmark * -1.75% 3.61% 9.49% 10.36% 71.54% n.a. n.a. 47.16%"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g06p",
+      "question": "How much does the manager of the Amova Singapore Dividend Equity Fund charge per year?",
+      "answer": "The manager of the Amova Singapore Dividend Equity Fund charges a management fee of 1.25% per annum [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The manager of the Amova Singapore Dividend Equity Fund charges a management fee of 1.25% per annum",
+          "added": "",
+          "reason": "The source explicitly states the management fee as 1.25% per annum.",
+          "supported": true,
+          "quotes": [
+            "Management 1.25% p.a."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g07p",
+      "question": "Is there an index that the Amova Singapore Dividend Equity Fund is measured against?",
+      "answer": "The Amova Singapore Dividend Equity Fund does not have a benchmark index against which it is measured. As of 1 November 2017, the benchmark (Straits Times Index) was removed, and the Fund is managed on a total return basis without seeking to outperform any benchmark [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund does not have a benchmark index against which it is measured.",
+          "added": "",
+          "reason": "The sources confirm that the benchmark was removed and the Fund is managed on a total return basis without seeking to outperform any benchmark.",
+          "supported": true,
+          "quotes": [
+            "the benchmark for the Amova Singapore Dividend Equity Fund (i.e. Straits Times Index) has been removed and there will no longer be any benchmark for the Fund.",
+            "this Fund is managed on a total return basis and as such, it does not seek to outperform any benchmark."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g08p",
+      "question": "How much of the Amova Singapore Dividend Equity Fund is invested in the financial sector?",
+      "answer": "The Amova Singapore Dividend Equity Fund has 31.8% of its investments allocated to the financial sector [4].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund has 31.8% of its investments allocated to the financial sector",
+          "added": "",
+          "reason": "The source explicitly states the percentage allocated to the financial sector.",
+          "supported": true,
+          "quotes": [
+            "Financials 31.8%"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g09p",
+      "question": "What is the yearly cost of having the manager run the Principal Global Multi Asset Income Fund Class MYR?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g10p",
+      "question": "Between the KAF Bond Fund and the Amova Singapore Dividend Equity Fund, whose manager takes the bigger yearly cut?",
+      "answer": "The Amova Singapore Dividend Equity Fund has a management fee of 1.25% per annum [2], while the KAF Bond Fund has an annual management fee of 0.40% per annum [4]. Therefore, the manager of the Amova Singapore Dividend Equity Fund takes the bigger yearly cut.",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund has a management fee of 1.25% per annum.",
+          "added": "",
+          "reason": "This is directly stated in the source.",
+          "supported": true,
+          "quotes": [
+            "Management 1.25% p.a."
+          ]
+        },
+        {
+          "claim": "The KAF Bond Fund has an annual management fee of 0.40% per annum.",
+          "added": "",
+          "reason": "This is directly stated in the source.",
+          "supported": true,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV."
+          ]
+        },
+        {
+          "claim": "Therefore, the manager of the Amova Singapore Dividend Equity Fund takes the bigger yearly cut.",
+          "added": "",
+          "reason": "This conclusion follows from the supported claims about the management fees.",
+          "supported": true,
+          "quotes": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g11p",
+      "question": "How frequently must a firm refresh what it knows about a client for suitability purposes, and what can prompt a refresh?",
+      "answer": "A firm must regularly review client information to ensure it does not become manifestly out of date, inaccurate, or incomplete. The frequency of updates may vary depending on factors such as the client's risk profile and the type of financial instruments recommended. Significant changes in the client's circumstances can prompt a refresh of the information collected [1][2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "A firm must regularly review client information to ensure it does not become manifestly out of date, inaccurate, or incomplete.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Firms should regularly review client information to ensure that it does not become manifestly out of date, inaccurate or incomplete."
+          ]
+        },
+        {
+          "claim": "The frequency of updates may vary depending on factors such as the client's risk profile and the type of financial instruments recommended.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Frequency of update might vary depending on, for example, clients’ risk profiles and taking into account the type of financial instrument recommended."
+          ]
+        },
+        {
+          "claim": "Significant changes in the client's circumstances can prompt a refresh of the information collected.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "firms should implement procedures to encourage clients to update the information originally provided where significant changes occur."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g12p",
+      "question": "If a firm uses a questionnaire to gauge how much risk a client is willing to accept, what should it steer clear of and what alternative is suggested?",
+      "answer": "The firm should steer clear of asking clients whether they feel comfortable with taking risks. Instead, it is suggested that the firm should ask clients what level of loss over a given time period they would be willing to accept, either on the individual investment or on the overall portfolio [1][5].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The firm should steer clear of asking clients whether they feel comfortable with taking risks.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "instead of asking whether a client feels comfortable with taking risk, the firm should ask what level of loss over a given time period the client would be willing to accept"
+          ]
+        },
+        {
+          "claim": "Instead, it is suggested that the firm should ask clients what level of loss over a given time period they would be willing to accept, either on the individual investment or on the overall portfolio.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "the firm should ask what level of loss over a given time period the client would be willing to accept, either on the individual investment or on the overall portfolio"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g13p",
+      "question": "Before suggesting a product, what must a firm weigh up when similar products are on offer?",
+      "answer": "Before suggesting a product, a firm must weigh up the complexity of the products and ensure that it matches the client's information regarding their knowledge and experience. This includes considering the criteria and principles identified in MiFID II for assessing suitability, as well as ensuring that the information used to classify investment products is reliable, accurate, consistent, and up-to-date. Additionally, firms should adopt a more granular classification consistent with their suitability or appropriateness arrangements, particularly when defining the target market for products with homogeneous features [2][4][3].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Before suggesting a product, a firm must weigh up the complexity of the products and ensure that it matches the client's information regarding their knowledge and experience.",
+          "added": "",
+          "reason": "The sources support the need to consider product complexity and client knowledge for suitability assessments.",
+          "supported": true,
+          "quotes": [
+            "Considering the level of ‘complexity’ of products is particularly important, and this should be matched with a client’s information (in particular regarding their knowledge and experience)."
+          ]
+        },
+        {
+          "claim": "This includes considering the criteria and principles identified in MiFID II for assessing suitability.",
+          "added": "",
+          "reason": "The sources explicitly mention the importance of MiFID II criteria in the assessment process.",
+          "supported": true,
+          "quotes": [
+            "firms should also take into account the criteria and principles identified in MiFID II, when defining and appropriately graduating the level of complexity to be attributed to products for the purposes of the assessment of suitability."
+          ]
+        },
+        {
+          "claim": "Additionally, firms should adopt a more granular classification consistent with their suitability or appropriateness arrangements, particularly when defining the target market for products with homogeneous features.",
+          "added": "",
+          "reason": "The sources support the need for a granular classification in relation to target markets and suitability arrangements.",
+          "supported": true,
+          "quotes": [
+            "firms should adopt a more granular classification consistent with its suitability or appropriateness arrangements, where appropriate given the features of the products;"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g14p",
+      "question": "If a product maker finds that a CFD fits no intended group of clients, what should it do?",
+      "answer": "If a product maker finds that a CFD fits no intended group of clients, it should not make the product available for distribution [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "If a product maker finds that a CFD fits no intended group of clients, it should not make the product available for distribution.",
+          "added": "",
+          "reason": "The source explicitly states that if a manufacturer considers that a CFD does not have a compatible target market, it should not make the product available for distribution.",
+          "supported": true,
+          "quotes": [
+            "If a manufacturer considers that a CFD or product with similar characteristics does not have a compatible target market, it should not make the product available for distribution."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g15p",
+      "question": "When a distributor sells to people the product was explicitly not designed for, what must it do?",
+      "answer": "When a distributor sells a product to clients outside the target market identified by the manufacturer, it must report these deviations to the manufacturer as part of its obligation to provide sales information. This is particularly important if the sale of the product outside the target market becomes significant. The distributor should also consider whether the original target market was correct and if the distribution strategy needs to be reviewed or reconsidered [2][3].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "When a distributor sells a product to clients outside the target market identified by the manufacturer, it must report these deviations to the manufacturer as part of its obligation to provide sales information.",
+          "added": "",
+          "reason": "The sources support the claim that deviations must be reported to the manufacturer as part of the distributor's obligations.",
+          "supported": true,
+          "quotes": [
+            "Deviations from the target market... should be reported"
+          ]
+        },
+        {
+          "claim": "This is particularly important if the sale of the product outside the target market becomes significant.",
+          "added": "",
+          "reason": "The sources indicate that significant deviations should be taken into consideration during periodic reviews.",
+          "supported": true,
+          "quotes": [
+            "if the sale of a certain product outside the target market... has become a significant phenomenon"
+          ]
+        },
+        {
+          "claim": "The distributor should also consider whether the original target market was correct and if the distribution strategy needs to be reviewed or reconsidered.",
+          "added": "",
+          "reason": "The sources support the idea that the distributor may need to review the target market and distribution strategy.",
+          "supported": true,
+          "quotes": [
+            "the distributor may... come to the conclusion that the target market originally identified was not correct and that it needs to be reviewed or that the related distribution strategy was not appropriate for the product and has to be reconsidered"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g16p",
+      "question": "On what basis should firms periodically check that products still suit their intended clients?",
+      "answer": "Firms should periodically check that products still suit their intended clients based on various conditions, including adverse market conditions, regulatory developments, client complaints, sales outside the target market, and results from client surveys or online client trading behavior. The frequency and depth of these product reviews should take into account the nature of the product and, where appropriate, the service provided. For simpler products distributed under the execution-only exemption, reviews can be less frequent and driven by client complaints or significant market events affecting the product’s risk-return profile [3][5].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Firms should periodically check that products still suit their intended clients based on various conditions, including adverse market conditions, regulatory developments, client complaints, sales outside the target market, and results from client surveys or online client trading behavior.",
+          "added": "",
+          "reason": "The sources support this claim as they mention the need to consider conditions such as adverse market conditions, regulatory developments, client complaints, and sales outside the target market.",
+          "supported": true,
+          "quotes": [
+            "conditions (e.g., adverse market conditions, regulatory developments) and distribution (e.g., client complaints, sales outside the target market, results from client surveys, online client trading behaviour)."
+          ]
+        },
+        {
+          "claim": "The frequency and depth of these product reviews should take into account the nature of the product and, where appropriate, the service provided.",
+          "added": "",
+          "reason": "This claim is supported by the sources which state that firms should determine the frequency and depth of product reviews while considering the nature of the product and service.",
+          "supported": true,
+          "quotes": [
+            "Firms should determine the frequency and depth of product reviews while taking into account the nature of the product and, where appropriate, the service."
+          ]
+        },
+        {
+          "claim": "For simpler products distributed under the execution-only exemption, reviews can be less frequent and driven by client complaints or significant market events affecting the product’s risk-return profile.",
+          "added": "",
+          "reason": "The sources support this claim as they specify that for simpler products, product reviews can be less frequent and may be driven by client complaints and market events.",
+          "supported": true,
+          "quotes": [
+            "for certain simpler products distributed under the execution-only exemption, product reviews can be less frequent and require less depth, and ad-hoc reviews can in such cases to a large extent be driven by client complaints and/or market events that significantly affect the product’s risk-return profile."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g17p",
+      "question": "What does FINMA Circular 2023/1 mean by the level of disruption an institution is prepared to accept?",
+      "answer": "FINMA Circular 2023/1 defines the level of disruption an institution is prepared to accept as the \"tolerance for disruption.\" This refers to the extent (such as duration or expected damage) of disruption of a critical function that the institution is willing to accept, taking into account severe but plausible scenarios. Each critical function must have a defined tolerance for disruption, which reflects the institution's ability to restore its critical functions within that tolerance in case of a disruption [1][2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "FINMA Circular 2023/1 defines the level of disruption an institution is prepared to accept as the 'tolerance for disruption.'",
+          "added": "",
+          "reason": "The claim accurately reflects the definition provided in the source.",
+          "supported": true,
+          "quotes": [
+            "the tolerance for disruption"
+          ]
+        },
+        {
+          "claim": "This refers to the extent (such as duration or expected damage) of disruption of a critical function that the institution is willing to accept, taking into account severe but plausible scenarios.",
+          "added": "",
+          "reason": "The claim accurately describes the extent of disruption as stated in the source.",
+          "supported": true,
+          "quotes": [
+            "the extent (e.g. the duration or expected damage) of the disruption of a critical function that the institution is willing to accept, taking severe but plausible scenarios into account"
+          ]
+        },
+        {
+          "claim": "Each critical function must have a defined tolerance for disruption, which reflects the institution's ability to restore its critical functions within that tolerance in case of a disruption.",
+          "added": "",
+          "reason": "The claim is supported by the source, which states that a tolerance for disruption must be defined for each critical function and relates to the institution's ability to restore critical functions.",
+          "supported": true,
+          "quotes": [
+            "A tolerance for disruption must be defined for each critical function.",
+            "Operational resilience refers to the institution’s ability to restore its critical functions in case of a disruption within the tolerance for disruption."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g18p",
+      "question": "How frequently must key continuity and recovery measures be exercised under the FINMA circular?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g19p",
+      "question": "Which body signs off on the critical functions and how much disruption is tolerable, and how often?",
+      "answer": "The board of directors and the executive board must be involved in the reporting regarding operational resilience, which includes the identification and assessment of operational risks for critical functions. This reporting must take place annually and also in the event of significant control weaknesses or incidents that jeopardise operational resilience [5]. The institution is required to keep an inventory of its critical functions, which includes the tolerances for disruption, and this inventory must be reviewed and updated at least annually [5].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The board of directors and the executive board must be involved in the reporting regarding operational resilience, which includes the identification and assessment of operational risks for critical functions.",
+          "added": "",
+          "reason": "The sources support this claim as they specify the involvement of the board in reporting.",
+          "supported": true,
+          "quotes": [
+            "Reporting to the board of directors and the executive board must take place annually and in the event of significant control weaknesses or incidents that jeopardise operational resilience."
+          ]
+        },
+        {
+          "claim": "This reporting must take place annually and also in the event of significant control weaknesses or incidents that jeopardise operational resilience.",
+          "added": "",
+          "reason": "The sources explicitly state the frequency of reporting.",
+          "supported": true,
+          "quotes": [
+            "Reporting to the board of directors and the executive board must take place annually and in the event of significant control weaknesses or incidents that jeopardise operational resilience."
+          ]
+        },
+        {
+          "claim": "The institution is required to keep an inventory of its critical functions, which includes the tolerances for disruption, and this inventory must be reviewed and updated at least annually.",
+          "added": "",
+          "reason": "The sources confirm the requirement for an inventory and its review frequency.",
+          "supported": true,
+          "quotes": [
+            "The institution shall keep an inventory of its critical functions, which is reviewed and updated at least annually."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g20p",
+      "question": "Do managers of investment funds have to notify FINMA when they are hit by a hacking incident?",
+      "answer": "Yes, managers of investment funds are required to notify FINMA when they experience a hacking incident. According to FINMA Guidance 04/2024, institutions must report cyber attacks to FINMA as part of their obligations under the duty to report cyber attacks pursuant to Article 29 para. 2 FINMASA [4].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "managers of investment funds are required to notify FINMA when they experience a hacking incident",
+          "added": "",
+          "reason": "The sources explicitly state that institutions must report cyber attacks to FINMA as part of their obligations.",
+          "supported": true,
+          "quotes": [
+            "they are required to report cyber attacks to FINMA"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g21p",
+      "question": "How should banks deal with the legal and reputation dangers of doing business across borders, according to FINMA?",
+      "answer": "According to FINMA, banks should identify, mitigate, and monitor all legal and reputational risks associated with cross-border financial services. They are required to implement an effective system of internal control and ensure that business is conducted in a proper manner. Additionally, banks may need to assess the legal framework and risks, which could lead to changes in strategy, such as discontinuing services in certain markets or to specific client categories if deemed necessary for risk management [3][5].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "According to FINMA, banks should identify, mitigate, and monitor all legal and reputational risks associated with cross-border financial services.",
+          "added": "",
+          "reason": "This claim is supported as it directly reflects the guidance provided by FINMA regarding the responsibilities of banks.",
+          "supported": true,
+          "quotes": [
+            "institutions are required to identify, mitigate and monitor all risks, including legal and reputational risks"
+          ]
+        },
+        {
+          "claim": "They are required to implement an effective system of internal control and ensure that business is conducted in a proper manner.",
+          "added": "",
+          "reason": "This claim is supported as it accurately describes the requirements set forth by FINMA.",
+          "supported": true,
+          "quotes": [
+            "put in place an effective system of internal control",
+            "the requirement to assure that business is conducted in a proper manner"
+          ]
+        },
+        {
+          "claim": "Additionally, banks may need to assess the legal framework and risks, which could lead to changes in strategy, such as discontinuing services in certain markets or to specific client categories if deemed necessary for risk management.",
+          "added": "the phrase 'if deemed necessary for risk management' is not explicitly stated in the sources.",
+          "reason": "This claim is partially supported, but the added condition changes the meaning as it implies a necessity that is not explicitly stated in the sources.",
+          "supported": false,
+          "quotes": [
+            "appropriate measures must be taken to mitigate and eliminate risk",
+            "this may lead to changes in strategy",
+            "institutions may decide to dispense with cross-border services in certain target markets, or the provision of services to certain categories of client"
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Additionally, banks may need to assess the legal framework and risks, which could lead to changes in strategy, such as discontinuing services in certain markets or to specific client categories if deemed necessary for risk management.",
+          "reason": "This claim is partially supported, but the added condition changes the meaning as it implies a necessity that is not explicitly stated in the sources."
+        }
+      ]
+    },
+    {
+      "id": "g22p",
+      "question": "What growth rate does the IMF expect for the world economy in 2026 and 2027?",
+      "answer": "The IMF expects global growth to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027 [3].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The IMF expects global growth to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027",
+          "added": "",
+          "reason": "The source explicitly states the projected growth rates for the world economy in 2026 and 2027.",
+          "supported": true,
+          "quotes": [
+            "global growth is projected to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g23p",
+      "question": "By how much does the IMF expect worldwide consumer prices to rise in 2026?",
+      "answer": "The IMF projects that global headline inflation will rise from 4.1 percent in 2025 to 4.7 percent in 2026, driven mainly by higher energy and food prices [2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The IMF projects that global headline inflation will rise from 4.1 percent in 2025 to 4.7 percent in 2026, driven mainly by higher energy and food prices",
+          "added": "",
+          "reason": "The claim accurately reflects the information provided in the source regarding the projected increase in global headline inflation for 2026.",
+          "supported": true,
+          "quotes": [
+            "Headline inflation is projected to rise from 4.1 percent in 2025 to 4.7 percent in 2026, with the increase for 2026 driven mainly by higher energy and food prices."
+          ]
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

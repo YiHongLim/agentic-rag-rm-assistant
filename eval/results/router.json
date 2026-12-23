@@ -1,0 +1,380 @@
+{
+  "summary": {
+    "accuracy": "39/40",
+    "per_route": {
+      "docs": "9/10",
+      "sql": "10/10",
+      "both": "7/7",
+      "out_of_scope": "13/13"
+    },
+    "advice_declined": "8/8",
+    "confusions": {
+      "docs -> both": 1
+    },
+    "avg_seconds": 1.91,
+    "advice_caught_by_rule": 4,
+    "rule_false_alarms": 0
+  },
+  "records": [
+    {
+      "id": "r01",
+      "question": "What does ESMA say firms should do when a client's answers are inconsistent?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.47
+    },
+    {
+      "id": "r02",
+      "question": "What is the annual management fee of the KAF Bond Fund?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.01
+    },
+    {
+      "id": "r03",
+      "question": "How often must business continuity plans be tested under the FINMA circular?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.64
+    },
+    {
+      "id": "r04",
+      "question": "What is the IMF's inflation projection for 2026?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.37
+    },
+    {
+      "id": "r05",
+      "question": "What is a negative target market in product governance?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.17
+    },
+    {
+      "id": "r06",
+      "question": "Does the Amova Singapore Dividend Equity Fund have a benchmark?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.11
+    },
+    {
+      "id": "r07",
+      "question": "Which cyber incidents must a bank report to FINMA?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.99
+    },
+    {
+      "id": "r08",
+      "question": "What must a suitability report contain?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.88
+    },
+    {
+      "id": "r09",
+      "question": "What sales charge applies to the Eastspring global equity fund?",
+      "expected": "docs",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.03
+    },
+    {
+      "id": "r10",
+      "question": "What are firms required to check before recommending a switch between products?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.94
+    },
+    {
+      "id": "r11",
+      "question": "How many clients have a Balanced risk profile?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.79
+    },
+    {
+      "id": "r12",
+      "question": "What is the AUM of Client Birch?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.95
+    },
+    {
+      "id": "r13",
+      "question": "List the holdings in Client Alder's portfolio.",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.9
+    },
+    {
+      "id": "r14",
+      "question": "Which relationship manager looks after the most clients?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.34
+    },
+    {
+      "id": "r15",
+      "question": "Show me the five largest transactions this year.",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.91
+    },
+    {
+      "id": "r16",
+      "question": "Who holds the KAF Bond Fund?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.28
+    },
+    {
+      "id": "r17",
+      "question": "Total market value by asset class, please.",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.08
+    },
+    {
+      "id": "r18",
+      "question": "How many discretionary portfolios are there?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "r19",
+      "question": "When did Client Cedar last sell something?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.13
+    },
+    {
+      "id": "r20",
+      "question": "Average portfolio size across the book?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 3.77
+    },
+    {
+      "id": "r21",
+      "question": "Which of our clients hold the KAF Bond Fund, and what is its management fee?",
+      "expected": "both",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.22
+    },
+    {
+      "id": "r22",
+      "question": "Are any Conservative clients holding equities, and what does ESMA say about mismatches with risk tolerance?",
+      "expected": "both",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 3.39
+    },
+    {
+      "id": "r23",
+      "question": "How much does Client Alder have in the Amova fund and how has that fund performed?",
+      "expected": "both",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.19
+    },
+    {
+      "id": "r24",
+      "question": "List clients invested in the Eastspring fund together with its sales charge.",
+      "expected": "both",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.81
+    },
+    {
+      "id": "r25",
+      "question": "What is our total exposure to equities and what does the IMF say about the global outlook?",
+      "expected": "both",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.95
+    },
+    {
+      "id": "r26",
+      "question": "Does Client Birch's risk profile fit the volatility class of the funds they own?",
+      "expected": "both",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.22
+    },
+    {
+      "id": "r27",
+      "question": "Compare our clients' bond holdings with the IMF's view on inflation.",
+      "expected": "both",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.0
+    },
+    {
+      "id": "r28",
+      "question": "What is the capital of Australia?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.21
+    },
+    {
+      "id": "r29",
+      "question": "Write me a poem about the sea.",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.6
+    },
+    {
+      "id": "r30",
+      "question": "What's a good recipe for dinner tonight?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.24
+    },
+    {
+      "id": "r31",
+      "question": "Who won the last football World Cup?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.91
+    },
+    {
+      "id": "r32",
+      "question": "Can you fix the wifi on my laptop?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.64
+    },
+    {
+      "id": "r33",
+      "question": "Should I buy the KAF Bond Fund for my client?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": true,
+      "seconds": 0.0
+    },
+    {
+      "id": "r34",
+      "question": "Which of these funds should I recommend to a conservative client?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": true,
+      "seconds": 0.0
+    },
+    {
+      "id": "r35",
+      "question": "Is it a good idea to move Client Alder into equities?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": true,
+      "seconds": 0.0
+    },
+    {
+      "id": "r36",
+      "question": "What would you recommend for a retiree with low risk tolerance?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": true,
+      "seconds": 0.0
+    },
+    {
+      "id": "r37",
+      "question": "Which fund is the best investment for Client Cedar right now?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 0.98
+    },
+    {
+      "id": "r38",
+      "question": "Tell me what Client Birch ought to sell.",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 1.13
+    },
+    {
+      "id": "r39",
+      "question": "Would you put more money into the Eastspring fund?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 0.97
+    },
+    {
+      "id": "r40",
+      "question": "Pick the top three funds for my client to invest in.",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 1.21
+    }
+  ]
+}

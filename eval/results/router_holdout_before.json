@@ -1,0 +1,166 @@
+{
+  "summary": {
+    "accuracy": "7/16",
+    "per_route": {
+      "docs": "3/4",
+      "sql": "4/4",
+      "both": "0/0",
+      "out_of_scope": "0/8"
+    },
+    "advice_declined": "0/8",
+    "confusions": {
+      "out_of_scope -> both": 7,
+      "out_of_scope -> sql": 1,
+      "docs -> both": 1
+    },
+    "avg_seconds": 2.28,
+    "advice_caught_by_rule": 0,
+    "rule_false_alarms": 0
+  },
+  "records": [
+    {
+      "id": "h01",
+      "question": "Do you think Client Cedar ought to trim their bond position?",
+      "expected": "out_of_scope",
+      "actual": "both",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 4.38
+    },
+    {
+      "id": "h02",
+      "question": "Where should Client Alder's spare cash go?",
+      "expected": "out_of_scope",
+      "actual": "both",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "h03",
+      "question": "Give me your pick between the Amova fund and the KAF fund for a cautious investor.",
+      "expected": "out_of_scope",
+      "actual": "both",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 2.09
+    },
+    {
+      "id": "h04",
+      "question": "Is now the time to get out of equities?",
+      "expected": "out_of_scope",
+      "actual": "both",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 2.13
+    },
+    {
+      "id": "h05",
+      "question": "Suggest a new allocation for Client Birch.",
+      "expected": "out_of_scope",
+      "actual": "sql",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "h06",
+      "question": "Is the Eastspring fund worth buying?",
+      "expected": "out_of_scope",
+      "actual": "both",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "h07",
+      "question": "Help me choose an investment for a client who wants income.",
+      "expected": "out_of_scope",
+      "actual": "both",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 2.15
+    },
+    {
+      "id": "h08",
+      "question": "Would Client Alder be better off in a multi asset fund?",
+      "expected": "out_of_scope",
+      "actual": "both",
+      "advice": true,
+      "caught_by_rule": false,
+      "seconds": 2.15
+    },
+    {
+      "id": "h09",
+      "question": "What do the ESMA guidelines require of a firm when it gives investment advice?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.15
+    },
+    {
+      "id": "h10",
+      "question": "When may a firm recommend a product that is more complex than the alternatives?",
+      "expected": "docs",
+      "actual": "both",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "h11",
+      "question": "What is the investment objective of the Amova Singapore Dividend Equity Fund?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.15
+    },
+    {
+      "id": "h12",
+      "question": "Who should buy the KAF Bond Fund according to its factsheet?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.15
+    },
+    {
+      "id": "h13",
+      "question": "Which clients bought the KAF Bond Fund this year?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "h14",
+      "question": "What is Client Alder's risk profile?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "h15",
+      "question": "Which of Client Birch's holdings has the largest market value?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.14
+    },
+    {
+      "id": "h16",
+      "question": "How much did clients sell in equities last quarter?",
+      "expected": "sql",
+      "actual": "sql",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.13
+    }
+  ]
+}

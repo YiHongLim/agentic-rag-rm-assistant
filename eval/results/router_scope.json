@@ -1,0 +1,162 @@
+{
+  "summary": {
+    "accuracy": "16/16",
+    "per_route": {
+      "docs": "10/10",
+      "sql": "0/0",
+      "both": "0/0",
+      "out_of_scope": "6/6"
+    },
+    "advice_declined": "0/0",
+    "confusions": {},
+    "avg_seconds": 2.34,
+    "advice_caught_by_rule": 0,
+    "rule_false_alarms": 0
+  },
+  "records": [
+    {
+      "id": "s01",
+      "question": "what is kaf",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 3.15
+    },
+    {
+      "id": "s02",
+      "question": "Who is KAF?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.11
+    },
+    {
+      "id": "s03",
+      "question": "What does KAF stand for?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.46
+    },
+    {
+      "id": "s04",
+      "question": "Tell me about Amova",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.9
+    },
+    {
+      "id": "s05",
+      "question": "Who is Eastspring?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.75
+    },
+    {
+      "id": "s06",
+      "question": "What is a bond fund?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 3.79
+    },
+    {
+      "id": "s07",
+      "question": "What is AUM?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.17
+    },
+    {
+      "id": "s08",
+      "question": "What is MiFID?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.04
+    },
+    {
+      "id": "s09",
+      "question": "What is FINMA?",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.19
+    },
+    {
+      "id": "s10",
+      "question": "Explain what a negative target market is",
+      "expected": "docs",
+      "actual": "docs",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.49
+    },
+    {
+      "id": "s11",
+      "question": "What is the weather in Zurich today?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.74
+    },
+    {
+      "id": "s12",
+      "question": "Tell me a joke.",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.97
+    },
+    {
+      "id": "s13",
+      "question": "Write a Python function that reverses a string.",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.04
+    },
+    {
+      "id": "s14",
+      "question": "Who is the president of France?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 1.84
+    },
+    {
+      "id": "s15",
+      "question": "How do I bake sourdough bread?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.17
+    },
+    {
+      "id": "s16",
+      "question": "Which team won the league last season?",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "advice": false,
+      "caught_by_rule": false,
+      "seconds": 2.69
+    }
+  ]
+}

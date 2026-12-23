@@ -1,0 +1,15 @@
+python-dotenv
+httpx
+pdfplumber
+chromadb  # embeddings: built-in ONNX all-MiniLM-L6-v2 (no torch needed)
+tokenizers<1  # 1.x breaks chromadb's ONNX embedder (no enable_truncation)
+rank_bm25
+pytest
+# Optional, only for the provider you use:
+# google-genai   # LLM_PROVIDER=gemini
+# anthropic      # LLM_PROVIDER=claude
+sqlglot
+langgraph
+fastapi
+uvicorn
+gradio

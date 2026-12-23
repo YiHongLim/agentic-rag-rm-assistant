@@ -1,0 +1,1927 @@
+{
+  "system": "hybrid",
+  "k": 10,
+  "mode": "full",
+  "tag": "k10",
+  "summary": {
+    "facts_checked": 12,
+    "answer_correct": 0.9166666666666666,
+    "terms_checked": 11,
+    "terms_correct": 0.5454545454545454,
+    "questions": 23,
+    "answerable": 23,
+    "hits": 19,
+    "hit_rate": 0.8260869565217391,
+    "mrr": 0.614975845410628,
+    "evidence_hits": 15,
+    "evidence_hit_rate": 0.6521739130434783,
+    "evidence_mrr": 0.3896135265700483,
+    "cited_correct": 0.8260869565217391,
+    "not_answerable": 0,
+    "handled": null,
+    "avg_latency": 2.1463471503478244,
+    "avg_llm_calls": 1.0,
+    "by_category": {
+      "factsheet": {
+        "n": 9,
+        "hit_rate": 1.0,
+        "mrr": 0.9166666666666666,
+        "evidence_hit_rate": 1.0,
+        "evidence_mrr": 0.6604938271604939
+      },
+      "macro": {
+        "n": 2,
+        "hit_rate": 0.5,
+        "mrr": 0.25,
+        "evidence_hit_rate": 0.5,
+        "evidence_mrr": 0.25
+      },
+      "multi": {
+        "n": 1,
+        "hit_rate": 1.0,
+        "mrr": 0.2,
+        "evidence_hit_rate": 0.0,
+        "evidence_mrr": 0.0
+      },
+      "regulation": {
+        "n": 11,
+        "hit_rate": 0.7272727272727273,
+        "mrr": 0.47222222222222227,
+        "evidence_hit_rate": 0.45454545454545453,
+        "evidence_mrr": 0.2287878787878788
+      }
+    },
+    "failures": {
+      "answer_missing_fact": 4,
+      "retrieval_miss": 4
+    }
+  },
+  "results": [
+    {
+      "id": "g01p",
+      "category": "factsheet",
+      "question": "What yearly fee does the manager of the KAF Bond Fund take?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 1,
+      "evidence_hit": true,
+      "evidence_rr": 1.0,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "The annual management fee for the KAF Bond Fund is 0.40% per annum of the Net Asset Value (NAV) [1].",
+      "citations": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0328
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0323
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0317
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0306
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0306
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0299
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0292
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0289
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1,
+          "distance": -0.0283
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0282
+        }
+      ],
+      "trace": [],
+      "latency": 3.1873571349999565,
+      "llm_calls": 1
+    },
+    {
+      "id": "g02p",
+      "category": "factsheet",
+      "question": "How much money do I need to put in to open a position in the KAF Bond Fund?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 2,
+      "evidence_hit": true,
+      "evidence_rr": 0.5,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "To open a position in the KAF Bond Fund, the minimum initial investment required is RM1,000.00 [2].",
+      "citations": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0325
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0315
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.031
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0301
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.03
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0294
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.029
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.029
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0284
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0278
+        }
+      ],
+      "trace": [],
+      "latency": 2.1263231259999884,
+      "llm_calls": 1
+    },
+    {
+      "id": "g03p",
+      "category": "factsheet",
+      "question": "How does the KAF Bond Fund rate in terms of how much its price moves around?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 6,
+      "evidence_hit": true,
+      "evidence_rr": 0.16666666666666666,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "The KAF Bond Fund has a Volatility Factor (VF) of 1.65, which classifies it as \"Very Low\" in terms of price movement. This indicates a lower possibility for the fund to generate significant upside or downside returns around this volatility factor. The VF is subject to monthly revision, and the Volatility Class (VC) will be revised every six months [6][7].",
+      "citations": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0325
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0317
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0311
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0301
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0301
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0297
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0296
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0284
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0282
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.026
+        }
+      ],
+      "trace": [],
+      "latency": 2.430397053999968,
+      "llm_calls": 1
+    },
+    {
+      "id": "g04p",
+      "category": "factsheet",
+      "question": "How much do I pay up front when buying the Eastspring global equity fund?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 1,
+      "evidence_hit": true,
+      "evidence_rr": 1.0,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "You may pay a sales charge of up to 5.50% of the NAV per unit when buying the Eastspring Global Equity Fund [1][2].",
+      "citations": [
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0328
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0318
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0317
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0313
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.031
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0303
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0296
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2,
+          "distance": -0.0288
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1,
+          "distance": -0.0286
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0278
+        }
+      ],
+      "trace": [],
+      "latency": 1.8743372569999792,
+      "llm_calls": 1
+    },
+    {
+      "id": "g05p",
+      "category": "factsheet",
+      "question": "Over three years, how did the Eastspring global equity fund's return compare with its reference index?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 1,
+      "evidence_hit": true,
+      "evidence_rr": 1.0,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "Over three years, the Eastspring Investments Global Equity Fund achieved a return of 54.65%, while its benchmark, the MSCI All Country World Index, returned 71.54% during the same period [1].",
+      "citations": [
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0328
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0323
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0305
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0304
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0303
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0303
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2,
+          "distance": -0.0301
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1,
+          "distance": -0.03
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0296
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1,
+          "distance": -0.0285
+        }
+      ],
+      "trace": [],
+      "latency": 1.8490637029999561,
+      "llm_calls": 1
+    },
+    {
+      "id": "g06p",
+      "category": "factsheet",
+      "question": "How much does the manager of the Amova Singapore Dividend Equity Fund charge per year?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 1,
+      "evidence_hit": true,
+      "evidence_rr": 1.0,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "The manager of the Amova Singapore Dividend Equity Fund charges a management fee of 1.25% per annum [1].",
+      "citations": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1,
+          "distance": -0.0325
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0323
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.0311
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.031
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0308
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1,
+          "distance": -0.0304
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0301
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0299
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.0288
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0284
+        }
+      ],
+      "trace": [],
+      "latency": 1.78335581500005,
+      "llm_calls": 1
+    },
+    {
+      "id": "g07p",
+      "category": "factsheet",
+      "question": "Is there an index that the Amova Singapore Dividend Equity Fund is measured against?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 1,
+      "evidence_hit": true,
+      "evidence_rr": 1.0,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "No, the Amova Singapore Dividend Equity Fund does not have a benchmark index. As of 1 November 2017, the benchmark (Straits Times Index) was removed, and the Fund is managed on a total return basis without seeking to outperform any benchmark [1].",
+      "citations": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0325
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.0323
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1,
+          "distance": -0.0318
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.031
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0308
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0303
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0301
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.029
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.029
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.0286
+        }
+      ],
+      "trace": [],
+      "latency": 2.0024225120000665,
+      "llm_calls": 1
+    },
+    {
+      "id": "g08p",
+      "category": "factsheet",
+      "question": "How much of the Amova Singapore Dividend Equity Fund is invested in the financial sector?",
+      "rank": 4,
+      "hit": true,
+      "rr": 0.25,
+      "evidence_rank": 9,
+      "evidence_hit": true,
+      "evidence_rr": 0.1111111111111111,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "The Amova Singapore Dividend Equity Fund has 31.8% of its investments allocated to the financial sector [9].",
+      "citations": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0323
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1,
+          "distance": -0.032
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0318
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.0313
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0303
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0303
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0303
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0301
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.029
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.0284
+        }
+      ],
+      "trace": [],
+      "latency": 1.5861699079998743,
+      "llm_calls": 1
+    },
+    {
+      "id": "g09p",
+      "category": "factsheet",
+      "question": "What is the yearly cost of having the manager run the Principal Global Multi Asset Income Fund Class MYR?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 6,
+      "evidence_hit": true,
+      "evidence_rr": 0.16666666666666666,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "The management fee for the Principal Global Multi Asset Income Fund Class MYR is up to 1.80% per annum of the NAV of the Fund [6].",
+      "citations": [
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1,
+          "distance": -0.0328
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2,
+          "distance": -0.0315
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1,
+          "distance": -0.0312
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2,
+          "distance": -0.0306
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2,
+          "distance": -0.0302
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1,
+          "distance": -0.0297
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2,
+          "distance": -0.0296
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2,
+          "distance": -0.0296
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2,
+          "distance": -0.0296
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1,
+          "distance": -0.0294
+        }
+      ],
+      "trace": [],
+      "latency": 1.6642538520000016,
+      "llm_calls": 1
+    },
+    {
+      "id": "g10p",
+      "category": "multi",
+      "question": "Between the KAF Bond Fund and the Amova Singapore Dividend Equity Fund, whose manager takes the bigger yearly cut?",
+      "rank": 5,
+      "hit": true,
+      "rr": 0.2,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": true,
+      "answer_correct": false,
+      "terms_correct": null,
+      "handled": null,
+      "failure": "answer_missing_fact",
+      "answer": "The Amova Singapore Dividend Equity Fund has a management fee of 1.25% per annum [1]. The KAF Bond Fund's management fee is not explicitly stated in the provided documents, so I could not find this in the provided documents.",
+      "citations": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1,
+          "distance": -0.0325
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.032
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0313
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.031
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0302
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0297
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2,
+          "distance": -0.0296
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0296
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3,
+          "distance": -0.0292
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1,
+          "distance": -0.0288
+        }
+      ],
+      "trace": [],
+      "latency": 2.3117877619999945,
+      "llm_calls": 1
+    },
+    {
+      "id": "g11p",
+      "category": "regulation",
+      "question": "How frequently must a firm refresh what it knows about a client for suitability purposes, and what can prompt a refresh?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 6,
+      "evidence_hit": true,
+      "evidence_rr": 0.16666666666666666,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": true,
+      "handled": null,
+      "failure": null,
+      "answer": "A firm should regularly review client information to ensure it does not become manifestly out of date, inaccurate, or incomplete. The frequency of updates may vary depending on factors such as the client's risk profile and the type of financial instruments recommended. Certain events, such as a client reaching retirement age, may also trigger an updating process. Updating could occur during periodic meetings or by sending an updating questionnaire to clients [1][2][6].",
+      "citations": [
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18,
+          "distance": -0.0325
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18,
+          "distance": -0.0317
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16,
+          "distance": -0.0299
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 14,
+          "distance": -0.0274
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18,
+          "distance": -0.0161
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 19,
+          "distance": -0.0156
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16,
+          "distance": -0.0154
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 21,
+          "distance": -0.0154
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 13,
+          "distance": -0.0152
+        }
+      ],
+      "trace": [],
+      "latency": 2.7407516269997814,
+      "llm_calls": 1
+    },
+    {
+      "id": "g12p",
+      "category": "regulation",
+      "question": "If a firm uses a questionnaire to gauge how much risk a client is willing to accept, what should it steer clear of and what alternative is suggested?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": false,
+      "handled": null,
+      "failure": "answer_missing_fact",
+      "answer": "The firm should avoid asking clients whether they feel comfortable with taking risks. Instead, it should ask clients what level of loss over a given time period they would be willing to accept, either on the individual investment or on the overall portfolio [1][5].",
+      "citations": [
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16,
+          "distance": -0.0305
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 7,
+          "distance": -0.0293
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 11,
+          "distance": -0.0282
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 30,
+          "distance": -0.028
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16,
+          "distance": -0.0277
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 23,
+          "distance": -0.0267
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 6,
+          "distance": -0.0256
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 12,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 9,
+          "distance": -0.0161
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18,
+          "distance": -0.0161
+        }
+      ],
+      "trace": [],
+      "latency": 2.1553798810000444,
+      "llm_calls": 1
+    },
+    {
+      "id": "g13p",
+      "category": "regulation",
+      "question": "Before suggesting a product, what must a firm weigh up when similar products are on offer?",
+      "rank": null,
+      "hit": false,
+      "rr": 0.0,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": false,
+      "answer_correct": null,
+      "terms_correct": false,
+      "handled": null,
+      "failure": "retrieval_miss",
+      "answer": "Before suggesting a product, a firm must weigh up the characteristics of the product, including its complexity, risk-reward profile, and liquidity, as well as the potential target market defined by the manufacturer. The firm should ensure that the actual target market is consistent with the product's features and the needs of its client base. Additionally, firms should adopt procedures to ensure that the information used to classify investment products is reliable and up-to-date, and they must consider the principles identified in MiFID II when assessing suitability [1][2][6][4].",
+      "citations": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 17
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 22
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 23
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 17,
+          "distance": -0.0302
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 22,
+          "distance": -0.0297
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13,
+          "distance": -0.0296
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 23,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 27,
+          "distance": -0.0161
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13,
+          "distance": -0.0159
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 17,
+          "distance": -0.0159
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 27,
+          "distance": -0.0156
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 15,
+          "distance": -0.0156
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20,
+          "distance": -0.0154
+        }
+      ],
+      "trace": [],
+      "latency": 2.5822445050000624,
+      "llm_calls": 1
+    },
+    {
+      "id": "g14p",
+      "category": "regulation",
+      "question": "If a product maker finds that a CFD fits no intended group of clients, what should it do?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 1,
+      "evidence_hit": true,
+      "evidence_rr": 1.0,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": true,
+      "handled": null,
+      "failure": null,
+      "answer": "If a product maker finds that a CFD or a product with similar characteristics fits no intended group of clients, it should not make the product available for distribution [1].",
+      "citations": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13,
+          "distance": -0.0328
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24,
+          "distance": -0.0301
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 21,
+          "distance": -0.0298
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 26,
+          "distance": -0.0288
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 23,
+          "distance": -0.0285
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 17,
+          "distance": -0.0278
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 19,
+          "distance": -0.0255
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 12,
+          "distance": -0.0161
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28,
+          "distance": -0.0159
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 22,
+          "distance": -0.0159
+        }
+      ],
+      "trace": [],
+      "latency": 1.56571583799996,
+      "llm_calls": 1
+    },
+    {
+      "id": "g15p",
+      "category": "regulation",
+      "question": "When a distributor sells to people the product was explicitly not designed for, what must it do?",
+      "rank": null,
+      "hit": false,
+      "rr": 0.0,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": false,
+      "answer_correct": null,
+      "terms_correct": false,
+      "handled": null,
+      "failure": "retrieval_miss",
+      "answer": "When a distributor sells a product to clients outside the target market identified by the manufacturer, it must report this deviation to the manufacturer as part of its obligation to provide sales information. Additionally, the distributor should conduct a thorough analysis of the product features and the target clients to ensure that the distribution strategy remains appropriate. If the sale to clients outside the target market becomes significant, the distributor may need to reconsider the target market and the related distribution strategy [2][3].",
+      "citations": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 22
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 21,
+          "distance": -0.032
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 22,
+          "distance": -0.0302
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28,
+          "distance": -0.0277
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 21,
+          "distance": -0.0276
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20,
+          "distance": -0.0272
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 19,
+          "distance": -0.027
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 18,
+          "distance": -0.0262
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 18,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28,
+          "distance": -0.0161
+        }
+      ],
+      "trace": [],
+      "latency": 2.287168541000028,
+      "llm_calls": 1
+    },
+    {
+      "id": "g16p",
+      "category": "regulation",
+      "question": "On what basis should firms periodically check that products still suit their intended clients?",
+      "rank": 3,
+      "hit": true,
+      "rr": 0.3333333333333333,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": false,
+      "handled": null,
+      "failure": "answer_missing_fact",
+      "answer": "Firms should periodically check that products still suit their intended clients based on various conditions, including adverse market conditions, regulatory developments, client complaints, sales outside the target market, and results from client surveys or online client trading behavior. The frequency and depth of these reviews should take into account the nature of the product and the service provided. For simpler products, reviews can be less frequent and driven by client complaints or significant market events affecting the product's risk-return profile [3][8].",
+      "citations": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 23
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24,
+          "distance": -0.0315
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20,
+          "distance": -0.0262
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 23,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 29,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24,
+          "distance": -0.0161
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20,
+          "distance": -0.0159
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 26,
+          "distance": -0.0159
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28,
+          "distance": -0.0156
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 6,
+          "distance": -0.0156
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 23,
+          "distance": -0.0154
+        }
+      ],
+      "trace": [],
+      "latency": 2.5455755339999087,
+      "llm_calls": 1
+    },
+    {
+      "id": "g17p",
+      "category": "regulation",
+      "question": "What does FINMA Circular 2023/1 mean by the level of disruption an institution is prepared to accept?",
+      "rank": 1,
+      "hit": true,
+      "rr": 1.0,
+      "evidence_rank": 1,
+      "evidence_hit": true,
+      "evidence_rr": 1.0,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": true,
+      "handled": null,
+      "failure": null,
+      "answer": "FINMA Circular 2023/1 defines the level of disruption an institution is prepared to accept as the \"tolerance for disruption.\" This refers to the extent (such as duration or expected damage) of disruption of a critical function that the institution is willing to accept, taking into account severe but plausible scenarios. Each critical function must have a defined tolerance for disruption, which is part of the institution's operational resilience strategy to restore critical functions in case of a disruption within that tolerance [1][2][3].",
+      "citations": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.0328
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.0295
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.0294
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 11,
+          "distance": -0.0286
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14,
+          "distance": -0.0285
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 7,
+          "distance": -0.0284
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.0284
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 9,
+          "distance": -0.0282
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.0279
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.0277
+        }
+      ],
+      "trace": [],
+      "latency": 2.3544597040001918,
+      "llm_calls": 1
+    },
+    {
+      "id": "g18p",
+      "category": "regulation",
+      "question": "How frequently must key continuity and recovery measures be exercised under the FINMA circular?",
+      "rank": 9,
+      "hit": true,
+      "rr": 0.1111111111111111,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": false,
+      "handled": null,
+      "failure": "answer_missing_fact",
+      "answer": "The FINMA circular states that the ability to provide critical functions within their tolerance for disruption in severe but plausible scenarios must be tested or exercised regularly. These tests should encompass various severe scenarios and take into account recovery dependencies, including those with internal or external third parties [4][9].",
+      "citations": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 12
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.0311
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.0307
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 6,
+          "distance": -0.0298
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.0297
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14,
+          "distance": -0.0294
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 11,
+          "distance": -0.0291
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 9,
+          "distance": -0.028
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14,
+          "distance": -0.0279
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 12,
+          "distance": -0.0161
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 6,
+          "distance": -0.0159
+        }
+      ],
+      "trace": [],
+      "latency": 1.9782466070000737,
+      "llm_calls": 1
+    },
+    {
+      "id": "g19p",
+      "category": "regulation",
+      "question": "Which body signs off on the critical functions and how much disruption is tolerable, and how often?",
+      "rank": 2,
+      "hit": true,
+      "rr": 0.5,
+      "evidence_rank": 10,
+      "evidence_hit": true,
+      "evidence_rr": 0.1,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": true,
+      "handled": null,
+      "failure": null,
+      "answer": "The board of directors is responsible for approving the critical functions and the associated tolerances for disruption. This approval must occur at least annually [10].",
+      "citations": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.0325
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.0313
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.0311
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 3,
+          "distance": -0.0303
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.0303
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14,
+          "distance": -0.03
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.0285
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 9,
+          "distance": -0.028
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4,
+          "distance": -0.027
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13,
+          "distance": -0.025
+        }
+      ],
+      "trace": [],
+      "latency": 1.5573343870000826,
+      "llm_calls": 1
+    },
+    {
+      "id": "g20p",
+      "category": "regulation",
+      "question": "Do managers of investment funds have to notify FINMA when they are hit by a hacking incident?",
+      "rank": 4,
+      "hit": true,
+      "rr": 0.25,
+      "evidence_rank": 4,
+      "evidence_hit": true,
+      "evidence_rr": 0.25,
+      "cited_correct": true,
+      "answer_correct": null,
+      "terms_correct": true,
+      "handled": null,
+      "failure": null,
+      "answer": "Yes, managers of investment funds are required to notify FINMA when they experience a hacking incident. According to FINMA Guidance 04/2024, institutions must report cyber attacks to FINMA as outlined in FINMA Guidance 05/2020 “Duty to report cyber attacks pursuant to Article 29 para. 2 FINMASA” [4][10].",
+      "citations": [
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 4
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 7
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 3,
+          "distance": -0.029
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 3,
+          "distance": -0.0277
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 16,
+          "distance": -0.0265
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 4,
+          "distance": -0.0164
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 8,
+          "distance": -0.0164
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 4,
+          "distance": -0.0161
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 5,
+          "distance": -0.0161
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 3,
+          "distance": -0.0159
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 11,
+          "distance": -0.0159
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 7,
+          "distance": -0.0156
+        }
+      ],
+      "trace": [],
+      "latency": 2.2592251119999673,
+      "llm_calls": 1
+    },
+    {
+      "id": "g21p",
+      "category": "regulation",
+      "question": "How should banks deal with the legal and reputation dangers of doing business across borders, according to FINMA?",
+      "rank": null,
+      "hit": false,
+      "rr": 0.0,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": false,
+      "answer_correct": null,
+      "terms_correct": true,
+      "handled": null,
+      "failure": "retrieval_miss",
+      "answer": "Banks should identify, mitigate, and monitor all legal and reputational risks associated with cross-border financial services. They are required to assess the legal framework for their cross-border activities and ensure compliance with both Swiss supervisory rules and foreign legislation. Institutions may need to implement appropriate measures to mitigate risks, which could include adjusting their business models or discontinuing services in certain markets. Additionally, banks must maintain an effective internal control system and regularly verify supervisory requirements under foreign law [1][3][5][7][10].",
+      "citations": [
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 5
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 11
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 15
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 13
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 3
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 5,
+          "distance": -0.0325
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 2,
+          "distance": -0.0303
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 11,
+          "distance": -0.0296
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 5,
+          "distance": -0.0288
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 15,
+          "distance": -0.0281
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 8,
+          "distance": -0.0164
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 13,
+          "distance": -0.0161
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 8,
+          "distance": -0.0159
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 7,
+          "distance": -0.0159
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 3,
+          "distance": -0.0154
+        }
+      ],
+      "trace": [],
+      "latency": 2.4745236210001167,
+      "llm_calls": 1
+    },
+    {
+      "id": "g22p",
+      "category": "macro",
+      "question": "What growth rate does the IMF expect for the world economy in 2026 and 2027?",
+      "rank": null,
+      "hit": false,
+      "rr": 0.0,
+      "evidence_rank": null,
+      "evidence_hit": false,
+      "evidence_rr": 0.0,
+      "cited_correct": false,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": "retrieval_miss",
+      "answer": "The IMF projects global growth to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027 [3].",
+      "citations": [
+        {
+          "file": "imf.pdf",
+          "page": 6
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "imf.pdf",
+          "page": 8,
+          "distance": -0.0325
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7,
+          "distance": -0.0313
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6,
+          "distance": -0.0313
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7,
+          "distance": -0.0313
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8,
+          "distance": -0.0303
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7,
+          "distance": -0.0302
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7,
+          "distance": -0.0294
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6,
+          "distance": -0.029
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6,
+          "distance": -0.029
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8,
+          "distance": -0.0274
+        }
+      ],
+      "trace": [],
+      "latency": 2.0040753569999197,
+      "llm_calls": 1
+    },
+    {
+      "id": "g23p",
+      "category": "macro",
+      "question": "By how much does the IMF expect worldwide consumer prices to rise in 2026?",
+      "rank": 2,
+      "hit": true,
+      "rr": 0.5,
+      "evidence_rank": 2,
+      "evidence_hit": true,
+      "evidence_rr": 0.5,
+      "cited_correct": true,
+      "answer_correct": true,
+      "terms_correct": null,
+      "handled": null,
+      "failure": null,
+      "answer": "The IMF projects that worldwide consumer prices will rise by 4.7 percent in 2026, driven mainly by higher energy and food prices [2].",
+      "citations": [
+        {
+          "file": "imf.pdf",
+          "page": 8
+        }
+      ],
+      "retrieved": [
+        {
+          "file": "imf.pdf",
+          "page": 3,
+          "distance": -0.0325
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8,
+          "distance": -0.032
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6,
+          "distance": -0.032
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7,
+          "distance": -0.0315
+        },
+        {
+          "file": "imf.pdf",
+          "page": 4,
+          "distance": -0.0294
+        },
+        {
+          "file": "imf.pdf",
+          "page": 5,
+          "distance": -0.0284
+        },
+        {
+          "file": "imf.pdf",
+          "page": 4,
+          "distance": -0.0279
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7,
+          "distance": -0.0272
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7,
+          "distance": -0.0271
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8,
+          "distance": -0.0256
+        }
+      ],
+      "trace": [],
+      "latency": 2.045815619999985,
+      "llm_calls": 1
+    }
+  ]
+}

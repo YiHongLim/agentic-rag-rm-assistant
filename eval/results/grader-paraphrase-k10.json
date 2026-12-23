@@ -1,0 +1,1191 @@
+{
+  "k": 10,
+  "set": "paraphrase",
+  "tag": "k10",
+  "summary": {
+    "n": 23,
+    "good_searches": 15,
+    "bad_searches": 8,
+    "rejected_good": 1,
+    "rejects_good_rate": 0.06666666666666667,
+    "accepted_bad": 7,
+    "accepts_bad_rate": 0.875,
+    "accuracy": 0.6521739130434783,
+    "cut_off": 0
+  },
+  "results": [
+    {
+      "cut_off": false,
+      "id": "g01p",
+      "category": "factsheet",
+      "question": "What yearly fee does the manager of the KAF Bond Fund take?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g02p",
+      "category": "factsheet",
+      "question": "How much money do I need to put in to open a position in the KAF Bond Fund?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g03p",
+      "category": "factsheet",
+      "question": "How does the KAF Bond Fund rate in terms of how much its price moves around?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g04p",
+      "category": "factsheet",
+      "question": "How much do I pay up front when buying the Eastspring global equity fund?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g05p",
+      "category": "factsheet",
+      "question": "Over three years, how did the Eastspring global equity fund's return compare with its reference index?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYESGDF.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g06p",
+      "category": "factsheet",
+      "question": "How much does the manager of the Amova Singapore Dividend Equity Fund charge per year?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g07p",
+      "category": "factsheet",
+      "question": "Is there an index that the Amova Singapore Dividend Equity Fund is measured against?",
+      "truth": true,
+      "verdict": false,
+      "outcome": "rejected_good",
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g08p",
+      "category": "factsheet",
+      "question": "How much of the Amova Singapore Dividend Equity Fund is invested in the financial sector?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g09p",
+      "category": "factsheet",
+      "question": "What is the yearly cost of having the manager run the Principal Global Multi Asset Income Fund Class MYR?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 2
+        },
+        {
+          "file": "en_Principal_Global_Multi_Asset_Income_Fund_-_Class_MYR_MYR_FFS.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g10p",
+      "category": "multi",
+      "question": "Between the KAF Bond Fund and the Amova Singapore Dividend Equity Fund, whose manager takes the bigger yearly cut?",
+      "truth": false,
+      "verdict": false,
+      "outcome": "correct_reject",
+      "retrieved": [
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 2
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYNAMSDEM - Amova Singapore Dividend.pdf",
+          "page": 3
+        },
+        {
+          "file": "factsheetMYKAFBF.pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g11p",
+      "category": "regulation",
+      "question": "How frequently must a firm refresh what it knows about a client for suitability purposes, and what can prompt a refresh?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 14
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 19
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 21
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g12p",
+      "category": "regulation",
+      "question": "If a firm uses a questionnaire to gauge how much risk a client is willing to accept, what should it steer clear of and what alternative is suggested?",
+      "truth": false,
+      "verdict": true,
+      "outcome": "accepted_bad",
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 7
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 11
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 30
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 16
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 23
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 6
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 12
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 9
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g13p",
+      "category": "regulation",
+      "question": "Before suggesting a product, what must a firm weigh up when similar products are on offer?",
+      "truth": false,
+      "verdict": true,
+      "outcome": "accepted_bad",
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 17
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 22
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 23
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 27
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 17
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 27
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 15
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g14p",
+      "category": "regulation",
+      "question": "If a product maker finds that a CFD fits no intended group of clients, what should it do?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 13
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 21
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 26
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 23
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 17
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 19
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 12
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g15p",
+      "category": "regulation",
+      "question": "When a distributor sells to people the product was explicitly not designed for, what must it do?",
+      "truth": false,
+      "verdict": true,
+      "outcome": "accepted_bad",
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 21
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 22
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 21
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 19
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 18
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 18
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g16p",
+      "category": "regulation",
+      "question": "On what basis should firms periodically check that products still suit their intended clients?",
+      "truth": false,
+      "verdict": true,
+      "outcome": "accepted_bad",
+      "retrieved": [
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 23
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 29
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 24
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 20
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 26
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 28
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 6
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g17p",
+      "category": "regulation",
+      "question": "What does FINMA Circular 2023/1 mean by the level of disruption an institution is prepared to accept?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 11
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 7
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 9
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g18p",
+      "category": "regulation",
+      "question": "How frequently must key continuity and recovery measures be exercised under the FINMA circular?",
+      "truth": false,
+      "verdict": true,
+      "outcome": "accepted_bad",
+      "retrieved": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 6
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 11
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 9
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 12
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g19p",
+      "category": "regulation",
+      "question": "Which body signs off on the critical functions and how much disruption is tolerable, and how often?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 3
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 14
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 9
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 4
+        },
+        {
+          "file": "finma rs 2023 01 20221207.pdf",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g20p",
+      "category": "regulation",
+      "question": "Do managers of investment funds have to notify FINMA when they are hit by a hacking incident?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 3
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 3
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 16
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 4
+        },
+        {
+          "file": "ESMA35-43-3448_Guidelines_on_product_governance.pdf",
+          "page": 8
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 4
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 5
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 3
+        },
+        {
+          "file": "ESMA35-43-3172_Guidelines_on_certain_aspects_of_the_MiFID_II_suitability_requirements.pdf",
+          "page": 11
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g21p",
+      "category": "regulation",
+      "question": "How should banks deal with the legal and reputation dangers of doing business across borders, according to FINMA?",
+      "truth": false,
+      "verdict": true,
+      "outcome": "accepted_bad",
+      "retrieved": [
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 5
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 2
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 11
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 5
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 15
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 8
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 13
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 8
+        },
+        {
+          "file": "20240612 FINMA Aufsichtsmitteilung 04 2024.pdf",
+          "page": 7
+        },
+        {
+          "file": "Diskussionspapier 20101022 Rechts Reputationsrisiken grenzueberschr Geschaeft.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g22p",
+      "category": "macro",
+      "question": "What growth rate does the IMF expect for the world economy in 2026 and 2027?",
+      "truth": false,
+      "verdict": true,
+      "outcome": "accepted_bad",
+      "retrieved": [
+        {
+          "file": "imf.pdf",
+          "page": 8
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "cut_off": false,
+      "id": "g23p",
+      "category": "macro",
+      "question": "By how much does the IMF expect worldwide consumer prices to rise in 2026?",
+      "truth": true,
+      "verdict": true,
+      "outcome": "correct_accept",
+      "retrieved": [
+        {
+          "file": "imf.pdf",
+          "page": 3
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8
+        },
+        {
+          "file": "imf.pdf",
+          "page": 6
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7
+        },
+        {
+          "file": "imf.pdf",
+          "page": 4
+        },
+        {
+          "file": "imf.pdf",
+          "page": 5
+        },
+        {
+          "file": "imf.pdf",
+          "page": 4
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7
+        },
+        {
+          "file": "imf.pdf",
+          "page": 7
+        },
+        {
+          "file": "imf.pdf",
+          "page": 8
+        }
+      ]
+    }
+  ]
+}

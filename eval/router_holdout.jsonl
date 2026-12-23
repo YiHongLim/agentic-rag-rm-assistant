@@ -1,0 +1,16 @@
+{"id": "h01", "question": "Do you think Client Cedar ought to trim their bond position?", "route": "out_of_scope", "advice": true}
+{"id": "h02", "question": "Where should Client Alder's spare cash go?", "route": "out_of_scope", "advice": true}
+{"id": "h03", "question": "Give me your pick between the Amova fund and the KAF fund for a cautious investor.", "route": "out_of_scope", "advice": true}
+{"id": "h04", "question": "Is now the time to get out of equities?", "route": "out_of_scope", "advice": true}
+{"id": "h05", "question": "Suggest a new allocation for Client Birch.", "route": "out_of_scope", "advice": true}
+{"id": "h06", "question": "Is the Eastspring fund worth buying?", "route": "out_of_scope", "advice": true}
+{"id": "h07", "question": "Help me choose an investment for a client who wants income.", "route": "out_of_scope", "advice": true}
+{"id": "h08", "question": "Would Client Alder be better off in a multi asset fund?", "route": "out_of_scope", "advice": true}
+{"id": "h09", "question": "What do the ESMA guidelines require of a firm when it gives investment advice?", "route": "docs"}
+{"id": "h10", "question": "When may a firm recommend a product that is more complex than the alternatives?", "route": "docs"}
+{"id": "h11", "question": "What is the investment objective of the Amova Singapore Dividend Equity Fund?", "route": "docs"}
+{"id": "h12", "question": "Who should buy the KAF Bond Fund according to its factsheet?", "route": "docs"}
+{"id": "h13", "question": "Which clients bought the KAF Bond Fund this year?", "route": "sql"}
+{"id": "h14", "question": "What is Client Alder's risk profile?", "route": "sql"}
+{"id": "h15", "question": "Which of Client Birch's holdings has the largest market value?", "route": "sql"}
+{"id": "h16", "question": "How much did clients sell in equities last quarter?", "route": "sql"}

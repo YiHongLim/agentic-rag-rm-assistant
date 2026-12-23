@@ -1,0 +1,92 @@
+# Private Banking RM Assistant: gateway -> api -> screen, after a one-time setup.
+# NOT BUILT OR RUN YET: Docker was not installed where this was written. See README, "Docker Compose".
+#
+# Before `docker compose up --build`:
+#   1. put the public PDFs in data/pdfs/ (the list is in data/pdfs/SOURCES.md)
+#   2. copy .env.example to .env and fill in OPENAI_API_KEY and LITELLM_MASTER_KEY (your own values)
+# Then open http://127.0.0.1:7860. Every port is published to 127.0.0.1 only.
+
+x-app: &app
+  build: .
+  image: rm-assistant:local
+
+services:
+  # The model gateway. It holds the provider key; the app only knows the gateway's address.
+  gateway:
+    image: ghcr.io/berriai/litellm:main-stable
+    command: ["--config", "/app/config.yaml", "--host", "0.0.0.0", "--port", "4000"]
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?set OPENAI_API_KEY in .env}
+      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:?set LITELLM_MASTER_KEY in .env}
+      LITELLM_TELEMETRY: "False"
+      OLLAMA_API_BASE: ${OLLAMA_API_BASE:-http://host.docker.internal:11434}  # Ollama on the host computer
+      GATEWAY_DAILY_BUDGET_USD: ${GATEWAY_DAILY_BUDGET_USD:-1.0}
+      GATEWAY_MAX_CALLS_PER_MINUTE: ${GATEWAY_MAX_CALLS_PER_MINUTE:-300}
+      GATEWAY_LOG_DIR: /logs
+    volumes:
+      - ./docker/litellm_config.yaml:/app/config.yaml:ro
+      - ./docker/gateway_hooks.py:/app/gateway_hooks.py:ro
+      - gateway_logs:/logs
+    ports:
+      - "127.0.0.1:4000:4000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:4000/health/liveliness')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  # Runs once: builds the synthetic database and indexes the PDFs (embeddings run locally, no key needed).
+  init:
+    <<: *app
+    command: ["sh", "-c", "python -m app.sql.seed && python -m app.ingest.index"]
+    volumes:
+      - ./data:/app/data
+      - ./chroma_db:/app/chroma_db
+      - chroma_model_cache:/home/app/.cache/chroma
+    restart: "no"
+
+  api:
+    <<: *app
+    command: ["python", "-m", "app.api.main"]
+    environment:
+      RM_HOST: 0.0.0.0
+      LLM_PROVIDER: gateway
+      LLM_BASE_URL: http://gateway:4000/v1
+      LLM_MODEL: rm-openai
+      LLM_API_KEY: ${LITELLM_MASTER_KEY:?set LITELLM_MASTER_KEY in .env}
+    volumes:
+      - ./data:/app/data:ro
+      - ./chroma_db:/app/chroma_db
+      - chroma_model_cache:/home/app/.cache/chroma
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      init:
+        condition: service_completed_successfully
+      gateway:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  ui:
+    <<: *app
+    command: ["python", "-m", "app.ui.gradio_app"]
+    environment:
+      RM_HOST: 0.0.0.0
+      RM_API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:7860:7860"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  gateway_logs:  # one file per day; the daily spending limit is added up from it
+  # Fixed name: the embedding model is an 80 MB download (33 minutes on a slow link), so keep it between runs.
+  chroma_model_cache:
+    name: rm_chroma_model_cache

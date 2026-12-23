@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated indexes and databases
+chroma_db/
+*.sqlite
+*.db
+
+# Source PDFs: listed in data/pdfs/SOURCES.md instead of committed
+data/pdfs/*.pdf
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db

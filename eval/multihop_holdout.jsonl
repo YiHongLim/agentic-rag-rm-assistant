@@ -1,0 +1,8 @@
+{"id": "n01", "question": "Which fund did Client Birch buy most recently, and what is its annual management fee?", "links": ["KAF Bond Fund"], "docs_keys": ["0.40%"]}
+{"id": "n02", "question": "For the fund that Client Juniper holds the most of, what is the management fee?", "links": ["Principal Global Multi Asset Income Fund"], "docs_keys": ["1.80%"]}
+{"id": "n03", "question": "What three-year return did the fund Client Orchid holds the most of achieve?", "links": ["Eastspring Investments Global Equity Fund"], "docs_keys": ["54.65%"]}
+{"id": "n04", "question": "How much of the fund Client Iris holds the most of is invested in financials?", "links": ["Amova Singapore Dividend Equity Fund"], "docs_keys": ["31.8%"]}
+{"id": "n05", "question": "What do the funds held by Client Maple charge for management?", "links": ["KAF Bond Fund", "Eastspring Investments Global Equity Fund"], "docs_keys": ["0.40%", "1.80%"]}
+{"id": "n06", "question": "What is the minimum initial investment of the fund held by the fewest of our clients?", "links": ["KAF Bond Fund"], "docs_keys": ["1,000"]}
+{"id": "n07", "question": "What is the management fee of the fund Client Poplar holds the most of?", "links": [], "docs_keys": []}
+{"id": "n08", "question": "What sales charge applies to the fund held by the largest number of our clients?", "links": ["Amova Singapore Dividend Equity Fund"], "docs_keys": ["5.00%"]}

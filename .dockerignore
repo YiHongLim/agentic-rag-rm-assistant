@@ -1,0 +1,13 @@
+.env
+.git
+.venv*
+.pytest_cache
+__pycache__
+*.pyc
+chroma_db
+data
+clients.csv
+docs
+tests
+.vscode
+.idea

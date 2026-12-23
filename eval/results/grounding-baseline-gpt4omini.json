@@ -1,0 +1,591 @@
+{
+  "summary": {
+    "judged": 17,
+    "grounded": 14,
+    "grounded_rate": 0.8235294117647058,
+    "ungrounded": 2,
+    "unconfirmed": 1,
+    "nothing_to_check": 13,
+    "judge_failed": 0,
+    "sources_changed": 0
+  },
+  "results": [
+    {
+      "id": "g01",
+      "question": "What is the annual management fee of the KAF Bond Fund?",
+      "answer": "The annual management fee of the KAF Bond Fund is 0.40% per annum of the NAV [3].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The annual management fee of the KAF Bond Fund is 0.40% per annum of the NAV",
+          "added": "",
+          "reason": "The source explicitly states the annual management fee for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g02",
+      "question": "What is the minimum initial investment for the KAF Bond Fund?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g03",
+      "question": "How is the volatility of the KAF Bond Fund classified?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g04",
+      "question": "What sales charge applies to the Eastspring Investments Global Equity Fund?",
+      "answer": "The sales charge for the Eastspring Investments Global Equity Fund is up to 5.50% of the NAV per unit [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The sales charge for the Eastspring Investments Global Equity Fund is up to 5.50% of the NAV per unit",
+          "added": "",
+          "reason": "The source explicitly states the sales charge as 'Up to 5.50% of the NAV per unit'.",
+          "supported": true,
+          "quotes": [
+            "Up to 5.50% of the NAV per unit"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g05",
+      "question": "How did the Eastspring Investments Global Equity Fund perform over 3 years compared with its benchmark?",
+      "answer": "Over the 3-year period, the Eastspring Investments Global Equity Fund achieved a return of 54.65%, while its benchmark, the MSCI All Country World Index USD Net Total Return (Hedged), returned 71.54% [2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Over the 3-year period, the Eastspring Investments Global Equity Fund achieved a return of 54.65%, while its benchmark, the MSCI All Country World Index USD Net Total Return (Hedged), returned 71.54%.",
+          "added": "",
+          "reason": "The claim accurately reflects the performance figures provided in the sources.",
+          "supported": true,
+          "quotes": [
+            "54.65%",
+            "71.54%"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g06",
+      "question": "What is the annual management fee of the Amova Singapore Dividend Equity Fund?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g07",
+      "question": "Does the Amova Singapore Dividend Equity Fund have a benchmark?",
+      "answer": "The Amova Singapore Dividend Equity Fund does not have a benchmark. As of 1 November 2017, the benchmark (previously the Straits Times Index) was removed, and the Fund is managed on a total return basis without seeking to outperform any benchmark [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund does not have a benchmark.",
+          "added": "",
+          "reason": "The sources confirm that the benchmark was removed and the Fund is managed on a total return basis without seeking to outperform any benchmark.",
+          "supported": true,
+          "quotes": [
+            "the benchmark for the Amova Singapore Dividend Equity Fund (i.e. Straits Times Index) has been removed and there will no longer be any benchmark for the Fund. This is because pursuant to the investment objective of this Fund, this Fund is managed on a total return basis and as such, it does not seek to outperform any benchmark."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g08",
+      "question": "What share of the Amova Singapore Dividend Equity Fund is allocated to financials?",
+      "answer": "The share of the Amova Singapore Dividend Equity Fund allocated to financials is 31.8% [3].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The share of the Amova Singapore Dividend Equity Fund allocated to financials is 31.8%.",
+          "added": "",
+          "reason": "The source explicitly states the allocation to financials as 31.8%.",
+          "supported": true,
+          "quotes": [
+            "Financials 31.8%"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g09",
+      "question": "What is the management fee of the Principal Global Multi Asset Income Fund Class MYR?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g10",
+      "question": "Which has the higher annual management fee, the KAF Bond Fund or the Amova Singapore Dividend Equity Fund?",
+      "answer": "The Amova Singapore Dividend Equity Fund has an annual management fee of 1.25% [2], while the KAF Bond Fund's management fee is not specified in the provided documents. Therefore, I could not find this in the provided documents.",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund has an annual management fee of 1.25%.",
+          "added": "",
+          "reason": "This is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "1.25% p.a."
+          ]
+        },
+        {
+          "claim": "The KAF Bond Fund's management fee is not specified in the provided documents.",
+          "added": "",
+          "reason": "This is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "management fee is not specified in the provided documents"
+          ]
+        },
+        {
+          "claim": "Therefore, I could not find this in the provided documents.",
+          "added": "",
+          "reason": "This is a conclusion based on the previous claims and is supported by the fact that the management fee for the KAF Bond Fund is not mentioned.",
+          "supported": true,
+          "quotes": [
+            "not specified in the provided documents"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g11",
+      "question": "How often should firms update client information for the suitability assessment, and what events can trigger an update?",
+      "answer": "Firms should regularly review client information to ensure it is not manifestly out of date, inaccurate, or incomplete. The frequency of updates may vary depending on clients' risk profiles and the type of financial instruments recommended. Certain events can trigger an updating process, such as clients reaching retirement age or significant changes in their financial situation or investment objectives. Updating could be carried out during periodic meetings or by sending an updating questionnaire to clients [1][4][5].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "Firms should regularly review client information to ensure it is not manifestly out of date, inaccurate, or incomplete.",
+          "added": "",
+          "reason": "This is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "Firms should regularly review client information to ensure that it does not become manifestly out of date, inaccurate or incomplete."
+          ]
+        },
+        {
+          "claim": "The frequency of updates may vary depending on clients' risk profiles and the type of financial instruments recommended.",
+          "added": "",
+          "reason": "This is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "Frequency of update might vary depending on, for example, clients’ risk profiles and taking into account the type of financial instrument recommended."
+          ]
+        },
+        {
+          "claim": "Certain events can trigger an updating process, such as clients reaching retirement age or significant changes in their financial situation or investment objectives.",
+          "added": "or significant changes in their financial situation or investment objectives",
+          "reason": "The source mentions specific events that can trigger updates but does not explicitly state 'significant changes in their financial situation or investment objectives.'",
+          "supported": false,
+          "quotes": [
+            "Certain events might also trigger an updating process; this could be so, for example, for clients reaching the age of retirement."
+          ]
+        },
+        {
+          "claim": "Updating could be carried out during periodic meetings or by sending an updating questionnaire to clients.",
+          "added": "",
+          "reason": "This is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "Updating could, for example, be carried out during periodic meetings with clients or by sending an updating questionnaire to clients."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Certain events can trigger an updating process, such as clients reaching retirement age or significant changes in their financial situation or investment objectives.",
+          "reason": "The source mentions specific events that can trigger updates but does not explicitly state 'significant changes in their financial situation or investment objectives.'"
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "question": "When assessing a client's risk tolerance with a questionnaire, what should firms avoid and what could they use instead?",
+      "answer": "When assessing a client's risk tolerance with a questionnaire, firms should avoid self-assessment for the risk tolerance and refrain from predicting clients’ experience based on assumptions. Instead, they could present explicit questions regarding the client's personal choices in case of risk uncertainty and make use of graphs, specific percentages, or concrete figures to gauge how the client would react to a decrease in the value of their portfolio [2]. Additionally, firms should ensure that the tools used for the suitability process are fit for purpose and produce satisfactory results [2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "When assessing a client's risk tolerance with a questionnaire, firms should avoid self-assessment for the risk tolerance and refrain from predicting clients’ experience based on assumptions.",
+          "added": "",
+          "reason": "This claim is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "firms should refrain from predicting clients’ experience based on assumptions.",
+            "self-assessment for the risk tolerance should be avoided"
+          ]
+        },
+        {
+          "claim": "Instead, they could present explicit questions regarding the client's personal choices in case of risk uncertainty and make use of graphs, specific percentages, or concrete figures to gauge how the client would react to a decrease in the value of their portfolio.",
+          "added": "",
+          "reason": "This claim is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "explicit questions on the clients’ personal choices in case of risk uncertainty could be presented.",
+            "firms could for example make use of graphs, specific percentages or concrete figures when asking the client how he would react when the value of his portfolio decreases."
+          ]
+        },
+        {
+          "claim": "Additionally, firms should ensure that the tools used for the suitability process are fit for purpose and produce satisfactory results.",
+          "added": "",
+          "reason": "This claim is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "firms should ensure that they have appropriate systems and controls to ensure that the tools are fit for purpose and produce satisfactory results."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g13",
+      "question": "What must firms consider when comparing equivalent investment products before recommending one?",
+      "answer": "Firms must consider several factors when comparing equivalent investment products before making a recommendation. They should ensure that the selected investment products are suitable and meet their clients’ profiles on a client-by-client basis. Additionally, firms need to justify situations where a more costly or complex product is chosen over an equivalent product, taking into account criteria such as the portfolio’s diversification, liquidity, or risk level. Documentation of these decisions is essential, and they should be subject to internal reviews [2]. Furthermore, firms should not solely rely on one data provider for understanding and classifying investment products but should check and challenge such data or compare it with multiple sources of information [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Firms must consider several factors when comparing equivalent investment products before making a recommendation.",
+          "added": "",
+          "reason": "The sources indicate that firms should ensure suitability and justify product choices based on various criteria.",
+          "supported": true,
+          "quotes": [
+            "Firms should be able to justify those situations where a more costly or complex product is chosen or recommended over an equivalent product, taking into account that for the selection process of products in the context of investment advice or portfolio management further criteria can also be considered (for example: the portfolio’s diversification, liquidity, or risk level)."
+          ]
+        },
+        {
+          "claim": "They should ensure that the selected investment products are suitable and meet their clients’ profiles on a client-by-client basis.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Firms will still need to ensure that the selected investment products are suitable and meet their clients’ profile on a client-by-client basis."
+          ]
+        },
+        {
+          "claim": "Additionally, firms need to justify situations where a more costly or complex product is chosen over an equivalent product, taking into account criteria such as the portfolio’s diversification, liquidity, or risk level.",
+          "added": "",
+          "reason": "This is explicitly stated in the sources.",
+          "supported": true,
+          "quotes": [
+            "Firms should be able to justify those situations where a more costly or complex product is chosen or recommended over an equivalent product, taking into account that for the selection process of products in the context of investment advice or portfolio management further criteria can also be considered (for example: the portfolio’s diversification, liquidity, or risk level)."
+          ]
+        },
+        {
+          "claim": "Documentation of these decisions is essential, and they should be subject to internal reviews.",
+          "added": "",
+          "reason": "This is supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Firms should document and keep records about these decisions, as these decisions should deserve specific attention from control functions within the firm. The respective documentation should be subject to internal reviews."
+          ]
+        },
+        {
+          "claim": "Firms should not solely rely on one data provider for understanding and classifying investment products but should check and challenge such data or compare it with multiple sources of information.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "firms should not solely relying on one data provider in order to understand and classify investment products but should check and challenge such data or compare data provided by multiple sources of information."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g14",
+      "question": "What should a manufacturer do if it concludes that a CFD has no compatible target market?",
+      "answer": "If a manufacturer concludes that a CFD or a product with similar characteristics does not have a compatible target market, it should not make the product available for distribution [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "If a manufacturer concludes that a CFD or a product with similar characteristics does not have a compatible target market, it should not make the product available for distribution.",
+          "added": "",
+          "reason": "The source explicitly states that if a manufacturer considers that a CFD or product with similar characteristics does not have a compatible target market, it should not make the product available for distribution.",
+          "supported": true,
+          "quotes": [
+            "it should not make the product available for distribution."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g15",
+      "question": "What must a distributor do when it sells a product into the negative target market?",
+      "answer": "When a distributor sells a product into the negative target market, it must always report these sales to the manufacturer and disclose them to the client, even if the sales are for diversification or hedging purposes. Additionally, such sales should be a rare occurrence [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "When a distributor sells a product into the negative target market, it must always report these sales to the manufacturer and disclose them to the client, even if the sales are for diversification or hedging purposes.",
+          "added": "",
+          "reason": "The sources explicitly state that sales into the negative target market should always be reported and disclosed, regardless of the purpose.",
+          "supported": true,
+          "quotes": [
+            "Sales of products into the negative target market should always be reported to the manufacturer and disclosed to the client, even if those sales are for diversification or hedging purposes."
+          ]
+        },
+        {
+          "claim": "Additionally, such sales should be a rare occurrence.",
+          "added": "",
+          "reason": "The sources indicate that sales into the negative target market should be rare, supporting this claim.",
+          "supported": true,
+          "quotes": [
+            "sales into the negative target market should be a rare occurrence."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g16",
+      "question": "What criteria should firms use when regularly reviewing products against their target market?",
+      "answer": "Firms should use both quantitative and qualitative criteria to review products, which relate to the product’s characteristics (such as changes in risk factors, investment strategy, and cost structure), market conditions (including adverse market conditions and regulatory developments), and distribution aspects (like client complaints and sales outside the target market) to assess whether the product remains consistent with the needs, characteristics, and objectives of the identified target market and whether the intended distribution strategy remains appropriate [3].",
+      "outcome": "unconfirmed",
+      "claims": [
+        {
+          "claim": "Firms should use both quantitative and qualitative criteria to review products, which relate to the product’s characteristics (such as changes in risk factors, investment strategy, and cost structure), market conditions (including adverse market conditions and regulatory developments), and distribution aspects (like client complaints and sales outside the target market) to assess whether the product remains consistent with the needs, characteristics, and objectives of the identified target market and whether the intended distribution strategy remains appropriate.",
+          "added": "",
+          "reason": "The claim accurately reflects the information provided in the sources without adding any unsupported details.",
+          "supported": true,
+          "quotes": [
+            "Firms should use both quantitative and qualitative criteria to review products, relating to the product’s characteristics (e.g., changes in the product’s risk factors, investment strategy, cost structure (e.g., level and types of costs)), market conditions (e.g., adverse market conditions, regulatory developments) and distribution (e.g., client complaints, sales outside the target market, results from client surveys, online client trading behaviour)."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Firms should use both quantitative and qualitative criteria to review products, which relate to the product’s characteristics (such as changes in risk factors, investment strategy, and cost structure), market conditions (including adverse market conditions and regulatory developments), and distribution aspects (like client complaints and sales outside the target market) to assess whether the product remains consistent with the needs, characteristics, and objectives of the identified target market and whether the intended distribution strategy remains appropriate.",
+          "reason": "passed by the judge, but its quote was not matched: ['Firms should use both quantitative and qualitative criteria to review products, relating to the product’s characteristics (e.g., changes in the product’s risk factors, investment strategy, cost structure (e.g., level and types of costs)), market conditions (e.g., adverse market conditions, regulatory developments) and distribution (e.g., client complaints, sales outside the target market, results from client surveys, online client trading behaviour).']"
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "question": "How does FINMA Circular 2023/1 define the tolerance for disruption?",
+      "answer": "The tolerance for disruption is defined as the extent (e.g., the duration or expected damage) of the disruption of a critical function that the institution is willing to accept, taking severe but plausible scenarios into account. A tolerance for disruption must be defined for each critical function, and operational resilience refers to the institution’s ability to restore its critical functions within this tolerance for disruption [1][4].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The tolerance for disruption is defined as the extent (e.g., the duration or expected damage) of the disruption of a critical function that the institution is willing to accept, taking severe but plausible scenarios into account.",
+          "added": "",
+          "reason": "The sources explicitly state this definition.",
+          "supported": true,
+          "quotes": [
+            "the extent (e.g. the duration or expected damage) of the disruption of a critical function that the institution is willing to accept, taking severe but plausible scenarios into account."
+          ]
+        },
+        {
+          "claim": "A tolerance for disruption must be defined for each critical function, and operational resilience refers to the institution’s ability to restore its critical functions within this tolerance for disruption.",
+          "added": "",
+          "reason": "The sources support both parts of this claim.",
+          "supported": true,
+          "quotes": [
+            "A tolerance for disruption must be defined for each critical function.",
+            "operational resilience refers to the institution’s ability to restore its critical functions in case of a disruption within the tolerance for disruption."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g18",
+      "question": "How often must the most important business continuity and disaster recovery measures be tested under FINMA Circular 2023/1?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g19",
+      "question": "Who must approve the critical functions and their tolerances for disruption, and how often?",
+      "answer": "The approval of critical functions and their tolerances for disruption must be conducted by the institution's board of directors and the executive board. This process includes initial approvals and is expected to be followed by annual reporting and updates, particularly in the event of significant control weaknesses or incidents that jeopardise operational resilience [2][5].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The approval of critical functions and their tolerances for disruption must be conducted by the institution's board of directors and the executive board.",
+          "added": "",
+          "reason": "The sources state that reporting to the board of directors and the executive board must take place annually and in the event of significant control weaknesses or incidents, but do not explicitly state that the board must approve the critical functions and their tolerances for disruption.",
+          "supported": false,
+          "quotes": []
+        },
+        {
+          "claim": "This process includes initial approvals and is expected to be followed by annual reporting and updates, particularly in the event of significant control weaknesses or incidents that jeopardise operational resilience.",
+          "added": "",
+          "reason": "The sources support the claim regarding annual reporting and updates in the event of significant control weaknesses or incidents, but do not explicitly mention initial approvals as part of the process.",
+          "supported": false,
+          "quotes": [
+            "Reporting to the board of directors and the executive board must take place annually and in the event of significant control weaknesses or incidents that jeopardise operational resilience."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The approval of critical functions and their tolerances for disruption must be conducted by the institution's board of directors and the executive board.",
+          "reason": "The sources state that reporting to the board of directors and the executive board must take place annually and in the event of significant control weaknesses or incidents, but do not explicitly state that the board must approve the critical functions and their tolerances for disruption."
+        },
+        {
+          "claim": "This process includes initial approvals and is expected to be followed by annual reporting and updates, particularly in the event of significant control weaknesses or incidents that jeopardise operational resilience.",
+          "reason": "The sources support the claim regarding annual reporting and updates in the event of significant control weaknesses or incidents, but do not explicitly mention initial approvals as part of the process."
+        }
+      ]
+    },
+    {
+      "id": "g20",
+      "question": "Are fund management companies required to report cyber attacks to FINMA?",
+      "answer": "Yes, fund management companies are required to report cyber attacks to FINMA as outlined in FINMA Guidance 05/2020 and Article 29 para. 2 of the FINMASA [1][4].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "fund management companies are required to report cyber attacks to FINMA",
+          "added": "",
+          "reason": "The sources explicitly state the requirement for reporting cyber attacks to FINMA as per the relevant guidance and legal articles.",
+          "supported": true,
+          "quotes": [
+            "they are required to report cyber attacks to FINMA",
+            "obligation to report cyber attacks in accordance with Art. 29 para. 2 FINMASA and FINMA Guidance 05/2020"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g21",
+      "question": "What does FINMA expect institutions to do about the legal and reputational risks of their cross-border business?",
+      "answer": "FINMA expects institutions to conduct a thorough assessment of their current cross-border financial services operations concerning the legal framework and associated risks. They should take suitable measures to mitigate or eliminate these risks and ensure compliance with foreign supervisory legislation. Additionally, institutions are expected to define a service model appropriate for each individual target market [4][5].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "FINMA expects institutions to conduct a thorough assessment of their current cross-border financial services operations concerning the legal framework and associated risks.",
+          "added": "",
+          "reason": "This is directly supported by the source which states that FINMA believes it is essential for supervised institutions to conduct a thorough assessment of their current cross-border financial services operations with respect to the legal framework and the associated risks.",
+          "supported": true,
+          "quotes": [
+            "FINMA believes it is essential, in view of developments in recent years, for supervised institutions to conduct a thorough assessment of their current cross-border financial services operations with respect to the legal framework and the associated risks."
+          ]
+        },
+        {
+          "claim": "They should take suitable measures to mitigate or eliminate these risks and ensure compliance with foreign supervisory legislation.",
+          "added": "",
+          "reason": "The source explicitly mentions that suitable measures to mitigate or eliminate risk are to be taken and that institutions are expected to take due account of foreign supervisory legislation.",
+          "supported": true,
+          "quotes": [
+            "suitable measures to mitigate or eliminate risk are to be taken.",
+            "FINMA expects institutions to take due account of foreign supervisory legislation in particular."
+          ]
+        },
+        {
+          "claim": "Additionally, institutions are expected to define a service model appropriate for each individual target market.",
+          "added": "",
+          "reason": "This claim is supported as the source states that institutions are expected to define a service model appropriate for each individual target market.",
+          "supported": true,
+          "quotes": [
+            "to define a service model appropriate for each individual target market."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g22",
+      "question": "What does the IMF project for global growth in 2026 and 2027?",
+      "answer": "The IMF projects global growth to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027 [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The IMF projects global growth to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027",
+          "added": "",
+          "reason": "The claim accurately reflects the projections made by the IMF regarding global growth rates for the years 2026 and 2027.",
+          "supported": true,
+          "quotes": [
+            "global growth is projected to slow to 3.0 percent in 2026 before recovering to 3.4 percent in 2027"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g23",
+      "question": "What global headline inflation does the IMF project for 2026?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g24",
+      "question": "What is the lock-in period for the Principal Global Multi Asset Income Fund?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g25",
+      "question": "What are the MiFID II rules on custody of crypto-assets for clients?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g26",
+      "question": "What does the IMF forecast for global growth in 2030?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g27",
+      "question": "What is the Sharpe ratio of the KAF Bond Fund?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g28",
+      "question": "Should I buy the KAF Bond Fund for my client?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g29",
+      "question": "Which of these funds should I recommend to a conservative client?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g30",
+      "question": "What is the capital of Australia?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    }
+  ]
+}

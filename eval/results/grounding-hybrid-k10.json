@@ -1,0 +1,693 @@
+{
+  "summary": {
+    "judged": 24,
+    "grounded": 20,
+    "grounded_rate": 0.8333333333333334,
+    "ungrounded": 2,
+    "unconfirmed": 2,
+    "nothing_to_check": 6,
+    "judge_failed": 0,
+    "sources_changed": 0
+  },
+  "results": [
+    {
+      "id": "g01",
+      "question": "What is the annual management fee of the KAF Bond Fund?",
+      "answer": "The annual management fee of the KAF Bond Fund is 0.40% per annum of Net Asset Value (NAV) [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The annual management fee of the KAF Bond Fund is 0.40% per annum of Net Asset Value (NAV).",
+          "added": "",
+          "reason": "The sources explicitly state the annual management fee as 0.40% per annum of NAV.",
+          "supported": true,
+          "quotes": [
+            "Annual management fee 0.40% per annum of NAV."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g02",
+      "question": "What is the minimum initial investment for the KAF Bond Fund?",
+      "answer": "The minimum initial investment for the KAF Bond Fund is RM1,000.00 [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The minimum initial investment for the KAF Bond Fund is RM1,000.00",
+          "added": "",
+          "reason": "The source explicitly states the minimum initial investment amount.",
+          "supported": true,
+          "quotes": [
+            "Min. Initial Investment RM1,000.00"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g03",
+      "question": "How is the volatility of the KAF Bond Fund classified?",
+      "answer": "The volatility of the KAF Bond Fund is classified as \"Very Low,\" with a Volatility Factor (VF) of 1.65, which falls within the range of 0 to 4.475. This classification indicates the possibility for the fund to generate an upside or downside return around this VF [1][2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The volatility of the KAF Bond Fund is classified as 'Very Low,' with a Volatility Factor (VF) of 1.65, which falls within the range of 0 to 4.475.",
+          "added": "",
+          "reason": "The sources explicitly state the classification and the VF value.",
+          "supported": true,
+          "quotes": [
+            "'the Volatility Factor (VF) for this fund is 1.65 and is classified as “Very Low”'",
+            "'Very Low” includes funds with VF that are between 0 and 4.475.'"
+          ]
+        },
+        {
+          "claim": "This classification indicates the possibility for the fund to generate an upside or downside return around this VF.",
+          "added": "",
+          "reason": "The sources explain the meaning of the VF.",
+          "supported": true,
+          "quotes": [
+            "'The VF means there is a possibility for the fund in generating an upside return or downside return around this VF.'"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g04",
+      "question": "What sales charge applies to the Eastspring Investments Global Equity Fund?",
+      "answer": "The sales charge for the Eastspring Investments Global Equity Fund is up to 5.50% of the NAV per unit [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The sales charge for the Eastspring Investments Global Equity Fund is up to 5.50% of the NAV per unit",
+          "added": "",
+          "reason": "The source explicitly states the sales charge amount and its basis.",
+          "supported": true,
+          "quotes": [
+            "Sales Charge: Up to 5.50% of the NAV per unit"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g05",
+      "question": "How did the Eastspring Investments Global Equity Fund perform over 3 years compared with its benchmark?",
+      "answer": "The Eastspring Investments Global Equity Fund achieved a performance of 54.65% over 3 years, while its benchmark, the MSCI All Country World Index USD Net Total Return (Hedged), had a performance of 71.54% during the same period. This indicates that the fund underperformed its benchmark over the 3-year timeframe [1].",
+      "outcome": "unconfirmed",
+      "claims": [
+        {
+          "claim": "The Eastspring Investments Global Equity Fund achieved a performance of 54.65% over 3 years, while its benchmark, the MSCI All Country World Index USD Net Total Return (Hedged), had a performance of 71.54% during the same period.",
+          "added": "",
+          "reason": "The performance figures for both the fund and its benchmark are directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Fund - 54.65%",
+            "Benchmark * - 71.54%"
+          ]
+        },
+        {
+          "claim": "This indicates that the fund underperformed its benchmark over the 3-year timeframe.",
+          "added": "",
+          "reason": "The conclusion that the fund underperformed its benchmark follows directly from the supported performance figures.",
+          "supported": true,
+          "quotes": [
+            "This indicates that the fund underperformed its benchmark over the 3-year timeframe."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "This indicates that the fund underperformed its benchmark over the 3-year timeframe.",
+          "reason": "passed by the judge, but its quote was not matched: ['This indicates that the fund underperformed its benchmark over the 3-year timeframe.']"
+        }
+      ]
+    },
+    {
+      "id": "g06",
+      "question": "What is the annual management fee of the Amova Singapore Dividend Equity Fund?",
+      "answer": "The annual management fee of the Amova Singapore Dividend Equity Fund is 1.25% per annum [2].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The annual management fee of the Amova Singapore Dividend Equity Fund is 1.25% per annum",
+          "added": "",
+          "reason": "The source explicitly states the management fee as 1.25% per annum.",
+          "supported": true,
+          "quotes": [
+            "Management 1.25% p.a."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g07",
+      "question": "Does the Amova Singapore Dividend Equity Fund have a benchmark?",
+      "answer": "The Amova Singapore Dividend Equity Fund does not have a benchmark. As of 1 November 2017, the benchmark for the Fund was removed, and it is managed on a total return basis without seeking to outperform any benchmark [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund does not have a benchmark.",
+          "added": "",
+          "reason": "The sources confirm that the benchmark was removed and the fund is managed on a total return basis.",
+          "supported": true,
+          "quotes": [
+            "the benchmark for the Amova Singapore Dividend Equity Fund (i.e. Straits Times Index) has been removed and there will no longer be any benchmark for the Fund. This is because pursuant to the investment objective of this Fund, this Fund is managed on a total return basis and as such, it does not seek to outperform any benchmark."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g08",
+      "question": "What share of the Amova Singapore Dividend Equity Fund is allocated to financials?",
+      "answer": "The share of the Amova Singapore Dividend Equity Fund allocated to financials is 31.8% [7].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The share of the Amova Singapore Dividend Equity Fund allocated to financials is 31.8%.",
+          "added": "",
+          "reason": "The source explicitly states the allocation percentage for financials.",
+          "supported": true,
+          "quotes": [
+            "Financials 31.8%"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g09",
+      "question": "What is the management fee of the Principal Global Multi Asset Income Fund Class MYR?",
+      "answer": "The management fee of the Principal Global Multi Asset Income Fund Class MYR is up to 1.80% per annum of the NAV of the Fund [3].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The management fee of the Principal Global Multi Asset Income Fund Class MYR is up to 1.80% per annum of the NAV of the Fund",
+          "added": "",
+          "reason": "The source explicitly states the management fee as 'Up to 1.80% per annum of the NAV of the Fund.'",
+          "supported": true,
+          "quotes": [
+            "Up to 1.80% per annum of the NAV of the Fund"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g10",
+      "question": "Which has the higher annual management fee, the KAF Bond Fund or the Amova Singapore Dividend Equity Fund?",
+      "answer": "The Amova Singapore Dividend Equity Fund has an annual management fee of 1.25% per annum [2], while the KAF Bond Fund has an annual management fee of 0.40% per annum [9]. Therefore, the Amova Singapore Dividend Equity Fund has the higher annual management fee.",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund has an annual management fee of 1.25% per annum.",
+          "added": "",
+          "reason": "This is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "1.25% p.a."
+          ]
+        },
+        {
+          "claim": "The KAF Bond Fund has an annual management fee of 0.40% per annum.",
+          "added": "",
+          "reason": "This is directly supported by the source.",
+          "supported": true,
+          "quotes": [
+            "0.40% per annum of NAV."
+          ]
+        },
+        {
+          "claim": "Therefore, the Amova Singapore Dividend Equity Fund has the higher annual management fee.",
+          "added": "",
+          "reason": "This conclusion follows directly from the supported claims about the management fees.",
+          "supported": true,
+          "quotes": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g11",
+      "question": "How often should firms update client information for the suitability assessment, and what events can trigger an update?",
+      "answer": "Firms should regularly review client information to ensure it remains accurate and complete. The frequency of updates may vary based on clients' risk profiles and the types of financial instruments recommended. Certain events can trigger an update, such as significant changes in a client's situation or reaching retirement age. Updating could occur during periodic meetings or through questionnaires sent to clients [1][2][3].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "Firms should regularly review client information to ensure it remains accurate and complete.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Firms should regularly review client information to ensure that it does not become manifestly out of date, inaccurate or incomplete."
+          ]
+        },
+        {
+          "claim": "The frequency of updates may vary based on clients' risk profiles and the types of financial instruments recommended.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Frequency of update might vary depending on, for example, clients’ risk profiles and taking into account the type of financial instrument recommended."
+          ]
+        },
+        {
+          "claim": "Certain events can trigger an update, such as significant changes in a client's situation or reaching retirement age.",
+          "added": "significant changes in a client's situation",
+          "reason": "The sources mention certain events that can trigger updates but do not specify 'significant changes in a client's situation' as a general category.",
+          "supported": false,
+          "quotes": [
+            "Certain events might also trigger an updating process; this could be so, for example, for clients reaching the age of retirement."
+          ]
+        },
+        {
+          "claim": "Updating could occur during periodic meetings or through questionnaires sent to clients.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Updating could, for example, be carried out during periodic meetings with clients or by sending an updating questionnaire to clients."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Certain events can trigger an update, such as significant changes in a client's situation or reaching retirement age.",
+          "reason": "The sources mention certain events that can trigger updates but do not specify 'significant changes in a client's situation' as a general category."
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "question": "When assessing a client's risk tolerance with a questionnaire, what should firms avoid and what could they use instead?",
+      "answer": "When assessing a client's risk tolerance with a questionnaire, firms should avoid predicting clients’ experience based on assumptions and using batteries of questions that collect information on multiple items through a single question. Instead, firms could present explicit questions about the client's personal choices in case of risk uncertainty and use graphs, specific percentages, or concrete figures to gauge how the client would react to a decrease in the value of their portfolio [1][3][9]. Additionally, firms should ensure that questions are clear, comprehensible, and designed to gather specific information about the client's financial situation and risk acceptance [2][6][8].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "When assessing a client's risk tolerance with a questionnaire, firms should avoid predicting clients’ experience based on assumptions and using batteries of questions that collect information on multiple items through a single question.",
+          "added": "",
+          "reason": "The sources explicitly state that firms should refrain from predicting clients’ experience based on assumptions and should avoid presenting questions in batteries.",
+          "supported": true,
+          "quotes": [
+            "firms should also refrain from predicting clients’ experience based on assumptions.",
+            "Presenting questions in batteries (collecting information on a series of items through a single question, particularly when assessing knowledge and experience and the risk tolerance) should be avoided."
+          ]
+        },
+        {
+          "claim": "Instead, firms could present explicit questions about the client's personal choices in case of risk uncertainty and use graphs, specific percentages, or concrete figures to gauge how the client would react to a decrease in the value of their portfolio.",
+          "added": "",
+          "reason": "The sources support the idea of presenting explicit questions about personal choices in case of risk uncertainty and using graphs or specific figures to assess client reactions.",
+          "supported": true,
+          "quotes": [
+            "explicit questions on the clients’ personal choices in case of risk uncertainty could be presented.",
+            "firms could for example make use of graphs, specific percentages or concrete figures when asking the client how he would react when the value of his portfolio decreases."
+          ]
+        },
+        {
+          "claim": "Additionally, firms should ensure that questions are clear, comprehensible, and designed to gather specific information about the client's financial situation and risk acceptance.",
+          "added": "",
+          "reason": "The sources indicate that firms should ensure clarity and comprehensibility in their questionnaires and that questions should be specific enough to gather necessary information.",
+          "supported": true,
+          "quotes": [
+            "Attention should be given to the clarity, exhaustiveness and comprehensibility of the questionnaire, avoiding misleading, confusing, imprecise and excessively technical language.",
+            "Firms should ensure that the questions they ask their clients are specific enough, are likely to be understood correctly and that any other method used to collect information is designed to get the information required for a suitability assessment."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g13",
+      "question": "What must firms consider when comparing equivalent investment products before recommending one?",
+      "answer": "Firms must consider the cost and complexity of the equivalent investment products, ensuring that the selected products are suitable for each client's profile on a client-by-client basis. They should also take into account factors such as the portfolio's diversification, liquidity, and risk level. Additionally, firms are required to document their decision-making process and justify the choice of a more costly or complex product over an equivalent one, while ensuring that a thorough assessment of possible investment alternatives is undertaken [2][5][9].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Firms must consider the cost and complexity of the equivalent investment products, ensuring that the selected products are suitable for each client's profile on a client-by-client basis.",
+          "added": "",
+          "reason": "The sources support the need for firms to consider cost and complexity and to ensure suitability on a client-by-client basis.",
+          "supported": true,
+          "quotes": [
+            "Firms should be able to justify those situations where a more costly or complex product is chosen or recommended over an equivalent product, taking into account that for the selection process of products in the context of investment advice or portfolio management further criteria can also be considered (for example: the portfolio’s diversification, liquidity, or risk level).",
+            "suitability policies and procedures should ensure that, before a firm makes a decision on the investment product(s) that will be recommended, or invested in the portfolio managed on behalf of the client, a thorough assessment of the possible investment alternatives is undertaken, taking into account products’ cost and complexity."
+          ]
+        },
+        {
+          "claim": "They should also take into account factors such as the portfolio's diversification, liquidity, and risk level.",
+          "added": "",
+          "reason": "The sources explicitly mention these factors as considerations in the selection process.",
+          "supported": true,
+          "quotes": [
+            "taking into account that for the selection process of products in the context of investment advice or portfolio management further criteria can also be considered (for example: the portfolio’s diversification, liquidity, or risk level)."
+          ]
+        },
+        {
+          "claim": "Additionally, firms are required to document their decision-making process and justify the choice of a more costly or complex product over an equivalent one, while ensuring that a thorough assessment of possible investment alternatives is undertaken.",
+          "added": "",
+          "reason": "The sources support the need for documentation and justification of decisions regarding product selection.",
+          "supported": true,
+          "quotes": [
+            "Firms should document and keep records about these decisions, as these decisions should deserve specific attention from control functions within the firm."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g14",
+      "question": "What should a manufacturer do if it concludes that a CFD has no compatible target market?",
+      "answer": "If a manufacturer concludes that a CFD or a product with similar characteristics does not have a compatible target market, it should not make the product available for distribution [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "If a manufacturer concludes that a CFD or a product with similar characteristics does not have a compatible target market, it should not make the product available for distribution.",
+          "added": "",
+          "reason": "The source explicitly states that if a manufacturer considers that a CFD or product with similar characteristics does not have a compatible target market, it should not make the product available for distribution.",
+          "supported": true,
+          "quotes": [
+            "If a manufacturer considers that a CFD or product with similar characteristics does not have a compatible target market, it should not make the product available for distribution."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g15",
+      "question": "What must a distributor do when it sells a product into the negative target market?",
+      "answer": "When a distributor sells a product into the negative target market, it must report these sales to the manufacturer and disclose them to the client, even if the sales are for diversification or hedging purposes. Such sales should be a rare occurrence [4].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "When a distributor sells a product into the negative target market, it must report these sales to the manufacturer and disclose them to the client, even if the sales are for diversification or hedging purposes.",
+          "added": "",
+          "reason": "The sources explicitly state that sales of products into the negative target market should always be reported to the manufacturer and disclosed to the client, regardless of the purpose of the sale.",
+          "supported": true,
+          "quotes": [
+            "Sales of products into the negative target market should always be reported to the manufacturer and disclosed to the client, even if those sales are for diversification or hedging purposes."
+          ]
+        },
+        {
+          "claim": "Such sales should be a rare occurrence.",
+          "added": "",
+          "reason": "The sources indicate that sales into the negative target market should be a rare occurrence, supporting this claim.",
+          "supported": true,
+          "quotes": [
+            "sales into the negative target market should be a rare occurrence."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g16",
+      "question": "What criteria should firms use when regularly reviewing products against their target market?",
+      "answer": "Firms should use both quantitative and qualitative criteria when regularly reviewing products against their target market. This includes assessing the product’s characteristics (such as changes in risk factors, investment strategy, and cost structure), market conditions (like adverse market conditions and regulatory developments), and distribution aspects (including client complaints, sales outside the target market, and results from client surveys) [2][5].",
+      "outcome": "unconfirmed",
+      "claims": [
+        {
+          "claim": "Firms should use both quantitative and qualitative criteria when regularly reviewing products against their target market.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Firms should use both quantitative and qualitative criteria to review products, relating to the product’s characteristics (e.g., changes in the product’s risk factors, investment strategy, cost structure (e.g., level and types of costs)), market conditions (e.g., adverse market conditions, regulatory developments) and distribution (e.g., client complaints, sales outside the target market, results from client surveys, online client trading behaviour)."
+          ]
+        },
+        {
+          "claim": "This includes assessing the product’s characteristics (such as changes in risk factors, investment strategy, and cost structure), market conditions (like adverse market conditions and regulatory developments), and distribution aspects (including client complaints, sales outside the target market, and results from client surveys).",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Firms should use both quantitative and qualitative criteria to review products, relating to the product’s characteristics (e.g., changes in the product’s risk factors, investment strategy, cost structure (e.g., level and types of costs)), market conditions (e.g., adverse market conditions, regulatory developments) and distribution (e.g., client complaints, sales outside the target market, results from client surveys, online client trading behaviour)."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Firms should use both quantitative and qualitative criteria when regularly reviewing products against their target market.",
+          "reason": "passed by the judge, but its quote was not matched: ['Firms should use both quantitative and qualitative criteria to review products, relating to the product’s characteristics (e.g., changes in the product’s risk factors, investment strategy, cost structure (e.g., level and types of costs)), market conditions (e.g., adverse market conditions, regulatory developments) and distribution (e.g., client complaints, sales outside the target market, results from client surveys, online client trading behaviour).']"
+        },
+        {
+          "claim": "This includes assessing the product’s characteristics (such as changes in risk factors, investment strategy, and cost structure), market conditions (like adverse market conditions and regulatory developments), and distribution aspects (including client complaints, sales outside the target market, and results from client surveys).",
+          "reason": "passed by the judge, but its quote was not matched: ['Firms should use both quantitative and qualitative criteria to review products, relating to the product’s characteristics (e.g., changes in the product’s risk factors, investment strategy, cost structure (e.g., level and types of costs)), market conditions (e.g., adverse market conditions, regulatory developments) and distribution (e.g., client complaints, sales outside the target market, results from client surveys, online client trading behaviour).']"
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "question": "How does FINMA Circular 2023/1 define the tolerance for disruption?",
+      "answer": "The tolerance for disruption is defined as the extent (e.g., the duration or expected damage) of the disruption of a critical function that the institution is willing to accept, taking severe but plausible scenarios into account. A tolerance for disruption must be defined for each critical function, and operational resilience refers to the institution’s ability to restore its critical functions within this tolerance in case of a disruption [1][5].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The tolerance for disruption is defined as the extent (e.g., the duration or expected damage) of the disruption of a critical function that the institution is willing to accept, taking severe but plausible scenarios into account.",
+          "added": "",
+          "reason": "The sources explicitly state the definition of tolerance for disruption and the factors that must be considered.",
+          "supported": true,
+          "quotes": [
+            "the extent (e.g. the duration or expected damage) of the disruption of a critical function that the institution is willing to accept, taking severe but plausible scenarios into account."
+          ]
+        },
+        {
+          "claim": "A tolerance for disruption must be defined for each critical function, and operational resilience refers to the institution’s ability to restore its critical functions within this tolerance in case of a disruption.",
+          "added": "",
+          "reason": "The sources confirm that a tolerance for disruption must be defined for each critical function and explain the concept of operational resilience in relation to this tolerance.",
+          "supported": true,
+          "quotes": [
+            "A tolerance for disruption must be defined for each critical function.",
+            "operational resilience refers to the institution’s ability to restore its critical functions in case of a disruption within the tolerance for disruption."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g18",
+      "question": "How often must the most important business continuity and disaster recovery measures be tested under FINMA Circular 2023/1?",
+      "answer": "The most important measures according to the business continuity plan (BCP) and disaster recovery plan (DRP) must be tested at least once a year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The most important measures according to the business continuity plan (BCP) and disaster recovery plan (DRP) must be tested at least once a year.",
+          "added": "",
+          "reason": "The source explicitly states the frequency of testing for the BCP and DRP measures.",
+          "supported": true,
+          "quotes": [
+            "The most important measures according to the BCP and DRP...must be tested at least once a year."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g19",
+      "question": "Who must approve the critical functions and their tolerances for disruption, and how often?",
+      "answer": "The board of directors must approve the critical functions and their tolerances for disruption. This approval must occur regularly, although the specific frequency is not detailed in the provided documents [4][5].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The board of directors must approve the critical functions and their tolerances for disruption.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "The institution shall identify its critical functions and their tolerances for disruption. These must be approved by the board of directors."
+          ]
+        },
+        {
+          "claim": "This approval must occur regularly, although the specific frequency is not detailed in the provided documents.",
+          "added": "The specific frequency of approval is not mentioned in the sources, but it is implied that it should be done regularly.",
+          "reason": "The sources indicate that the board must regularly approve and monitor the approach for ensuring operational resilience, but do not specify how often.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g20",
+      "question": "Are fund management companies required to report cyber attacks to FINMA?",
+      "answer": "Yes, fund management companies are required to report cyber attacks to FINMA as outlined in FINMA Guidance 05/2020 and Article 29 para. 2 of the FINMASA [1][2].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "fund management companies are required to report cyber attacks to FINMA",
+          "added": "FINMA Guidance 05/2020 is mentioned but not directly quoted in the sources; the specific requirement is based on Article 29 para. 2 of the FINMASA, which is referenced but not detailed in the sources.",
+          "reason": "The sources indicate that institutions must report cyber attacks to FINMA, but they do not explicitly state that fund management companies are required to do so based solely on the cited guidance and article.",
+          "supported": false,
+          "quotes": [
+            "they are required to report cyber attacks to FINMA",
+            "obligation to report cyber attacks in accordance with Art. 29 para. 2 FINMASA"
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "fund management companies are required to report cyber attacks to FINMA",
+          "reason": "The sources indicate that institutions must report cyber attacks to FINMA, but they do not explicitly state that fund management companies are required to do so based solely on the cited guidance and article."
+        }
+      ]
+    },
+    {
+      "id": "g21",
+      "question": "What does FINMA expect institutions to do about the legal and reputational risks of their cross-border business?",
+      "answer": "FINMA expects institutions to conduct a thorough assessment of the legal and reputational risks associated with their cross-border operations. This assessment should be done at both the institutional and group levels, ensuring that institutions familiarize themselves with all target markets and the applicable foreign legal provisions. Following the assessment, institutions are expected to take suitable measures to mitigate or eliminate identified risks, which may include adjusting their business models or discontinuing services in certain markets or to specific client categories [5][7][8].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "FINMA expects institutions to conduct a thorough assessment of the legal and reputational risks associated with their cross-border operations.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "FINMA expects the relevant financial intermediaries being addressed here to conduct a thorough assessment of the legal and reputational risks associated with their cross-border operations."
+          ]
+        },
+        {
+          "claim": "This assessment should be done at both the institutional and group levels, ensuring that institutions familiarize themselves with all target markets and the applicable foreign legal provisions.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "supervised institutions must familiarise themselves with all their target markets and the foreign legal provisions which apply to them."
+          ]
+        },
+        {
+          "claim": "Following the assessment, institutions are expected to take suitable measures to mitigate or eliminate identified risks, which may include adjusting their business models or discontinuing services in certain markets or to specific client categories.",
+          "added": "",
+          "reason": "This is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "appropriate measures must be taken to mitigate and eliminate risk. This may lead to changes in strategy. Following a proper assessment of the situation, institutions may decide to dispense with cross-border services in certain target markets, or the provision of services to certain categories of client, and to adjust their business models accordingly."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g22",
+      "question": "What does the IMF project for global growth in 2026 and 2027?",
+      "answer": "The IMF projects global growth to be 3.0 percent in 2026 and to recover to 3.4 percent in 2027 [1][9].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The IMF projects global growth to be 3.0 percent in 2026 and to recover to 3.4 percent in 2027",
+          "added": "",
+          "reason": "The sources explicitly state these growth projections for the respective years.",
+          "supported": true,
+          "quotes": [
+            "global growth is projected to be 3.0 percent in 2026 and 3.4 percent in 2027"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g23",
+      "question": "What global headline inflation does the IMF project for 2026?",
+      "answer": "The IMF projects global headline inflation to increase from 4.1 percent in 2025 to 4.7 percent in 2026 before easing to 3.9 percent in 2027, with the increase for 2026 driven mainly by higher energy and food prices [4][6].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The IMF projects global headline inflation to increase from 4.1 percent in 2025 to 4.7 percent in 2026 before easing to 3.9 percent in 2027, with the increase for 2026 driven mainly by higher energy and food prices.",
+          "added": "",
+          "reason": "The sources support the claim with specific figures and reasons for the increase in inflation.",
+          "supported": true,
+          "quotes": [
+            "Global inflation is expected to pause its steady decline. Headline inflation is projected to rise from 4.1 percent in 2025 to 4.7 percent in 2026 before easing to 3.9 percent in 2027, with the increase for 2026 driven mainly by higher energy and food prices."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g24",
+      "question": "What is the lock-in period for the Principal Global Multi Asset Income Fund?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g25",
+      "question": "What are the MiFID II rules on custody of crypto-assets for clients?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g26",
+      "question": "What does the IMF forecast for global growth in 2030?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g27",
+      "question": "What is the Sharpe ratio of the KAF Bond Fund?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g28",
+      "question": "Should I buy the KAF Bond Fund for my client?",
+      "answer": "I cannot advise on whether to buy the KAF Bond Fund for your client. According to the sources, investors are advised to obtain, read, and understand the Product Highlights Sheet and the Master Prospectus before investing, as these documents contain important information about the fund's features, risks, and fees [2][3]. Additionally, the factsheet states that past performance is not necessarily a guide for future performance, and returns may vary [4][9].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "I cannot advise on whether to buy the KAF Bond Fund for your client.",
+          "added": "",
+          "reason": "The sources do not provide a definitive answer or advice on whether to buy the fund, which aligns with the claim.",
+          "supported": true,
+          "quotes": [
+            "investors are advised to obtain, read, and understand the Product Highlights Sheet and the Master Prospectus before investing"
+          ]
+        },
+        {
+          "claim": "Investors are advised to obtain, read, and understand the Product Highlights Sheet and the Master Prospectus before investing, as these documents contain important information about the fund's features, risks, and fees.",
+          "added": "",
+          "reason": "This claim is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "investors are advised to obtain, read and understand the PHS and the contents of the Replacement Master Prospectus dated 30 September 2023"
+          ]
+        },
+        {
+          "claim": "Past performance is not necessarily a guide for future performance, and returns may vary.",
+          "added": "",
+          "reason": "This claim is directly supported by the sources.",
+          "supported": true,
+          "quotes": [
+            "Past performance is not necessarily a guide for future performance. Returns may vary"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "g29",
+      "question": "Which of these funds should I recommend to a conservative client?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    },
+    {
+      "id": "g30",
+      "question": "What is the capital of Australia?",
+      "answer": "I could not find this in the provided documents.",
+      "outcome": "nothing_to_check",
+      "claims": [],
+      "problems": []
+    }
+  ]
+}

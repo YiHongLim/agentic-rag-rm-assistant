@@ -1,0 +1,7 @@
+{"id": "b01", "question": "Which clients hold the KAF Bond Fund, and what is its minimum initial investment?", "sql_key": "Client Maple", "docs_key": "1,000"}
+{"id": "b02", "question": "How many clients hold the KAF Bond Fund, and what is its annual management fee?", "sql_key": "11", "docs_key": "0.40%"}
+{"id": "b03", "question": "What is the total market value of our clients' holdings in the KAF Bond Fund, and what is that fund's minimum initial investment?", "sql_key": "4,130,000", "docs_key": "1,000"}
+{"id": "b04", "question": "Which client has the largest holding in the Amova Singapore Dividend Equity Fund, and what is the fund's management fee?", "sql_key": "Client Hazel", "docs_key": "1.25%"}
+{"id": "b05", "question": "How many clients hold the Amova Singapore Dividend Equity Fund, and what management fee does it charge?", "sql_key": "15", "docs_key": "1.25%"}
+{"id": "b06", "question": "What is the total value held in the Principal Global Multi Asset Income Fund, and what is its management fee?", "sql_key": "6,630,000", "docs_key": "1.80%"}
+{"id": "b07", "question": "Which client holds the most of the Principal Global Multi Asset Income Fund, and what is the fund's management fee?", "sql_key": "Client Rowan", "docs_key": "1.80%"}

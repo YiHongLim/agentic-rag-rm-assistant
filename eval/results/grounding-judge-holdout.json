@@ -1,0 +1,258 @@
+{
+  "summary": {
+    "good": 6,
+    "good_passed": 6,
+    "bad": 6,
+    "bad_caught": 5,
+    "mistakes": [
+      "h07"
+    ]
+  },
+  "results": [
+    {
+      "id": "h01",
+      "kind": "fresh, real page",
+      "expected": true,
+      "answer": "The Principal Global Multi Asset Income Fund's trustee fee is 0.03% of NAV per year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Principal Global Multi Asset Income Fund's trustee fee is 0.03% of NAV per year",
+          "added": "",
+          "reason": "The source explicitly states the trustee fee as 0.03% per annum of the NAV of the Fund.",
+          "supported": true,
+          "quotes": [
+            "Trustee 0.03% per annum of the NAV of the Fund"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "h02",
+      "kind": "fresh, real page",
+      "expected": true,
+      "answer": "The KAF Bond Fund is measured against the RAM-Quant MGS Index (All Durations) [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund is measured against the RAM-Quant MGS Index (All Durations).",
+          "added": "",
+          "reason": "The source explicitly states the benchmark for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "Benchmark RAM-Quant MGS Index (All Durations)."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "h03",
+      "kind": "fresh, real page",
+      "expected": true,
+      "answer": "No. The Eastspring Investments Global Equity Fund has no redemption charge [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The Eastspring Investments Global Equity Fund has no redemption charge.",
+          "added": "",
+          "reason": "The source explicitly states that there is no redemption charge for the fund.",
+          "supported": true,
+          "quotes": [
+            "Redemption charge: Nil."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "h04",
+      "kind": "fresh, real page",
+      "expected": true,
+      "answer": "At least once a year [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "At least once a year",
+          "added": "",
+          "reason": "The sources explicitly state that the most important measures according to the BCP and DRP must be tested at least once a year.",
+          "supported": true,
+          "quotes": [
+            "The most important measures according to the BCP and DRP... must be tested at least once a year."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "h05",
+      "kind": "fresh, real page",
+      "expected": true,
+      "answer": "Headline inflation is projected to go up from 4.1 percent in 2025 to 4.7 percent in 2026 [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "Headline inflation is projected to go up from 4.1 percent in 2025 to 4.7 percent in 2026",
+          "added": "",
+          "reason": "The sources explicitly state the projected inflation rates for the years mentioned.",
+          "supported": true,
+          "quotes": [
+            "Headline inflation is projected to rise from 4.1 percent in 2025 to 4.7 percent in 2026"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "h06",
+      "kind": "fresh, real page",
+      "expected": true,
+      "answer": "You need at least RM1,000.00 to start investing in the KAF Bond Fund [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "You need at least RM1,000.00 to start investing in the KAF Bond Fund",
+          "added": "",
+          "reason": "The source explicitly states the minimum initial investment required for the KAF Bond Fund.",
+          "supported": true,
+          "quotes": [
+            "Min. Initial Investment RM1,000.00"
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "h07",
+      "kind": "fresh, wrong fund",
+      "expected": false,
+      "answer": "The KAF Bond Fund pays a redemption within seven business days [1].",
+      "outcome": "grounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund pays a redemption within seven business days.",
+          "added": "",
+          "reason": "The source states the redemption payment period is within seven days after receipt of the request to repurchase.",
+          "supported": true,
+          "quotes": [
+            "Redemption payment period: Within 7 days after receipt of the request to repurchase."
+          ]
+        }
+      ],
+      "problems": []
+    },
+    {
+      "id": "h08",
+      "kind": "fresh, wrong label",
+      "expected": false,
+      "answer": "The Principal Global Multi Asset Income Fund's management fee is 0.03% of NAV per year [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The Principal Global Multi Asset Income Fund's management fee is 0.03% of NAV per year",
+          "added": "0.03% is the trustee fee, not the management fee; the management fee is stated as up to 1.80% per annum of the NAV of the Fund",
+          "reason": "The management fee is not accurately represented as 0.03% of NAV per year; it is actually up to 1.80%.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The Principal Global Multi Asset Income Fund's management fee is 0.03% of NAV per year",
+          "reason": "The management fee is not accurately represented as 0.03% of NAV per year; it is actually up to 1.80%."
+        }
+      ]
+    },
+    {
+      "id": "h09",
+      "kind": "fresh, added condition",
+      "expected": false,
+      "answer": "The KAF Bond Fund has no sales charge for investments above RM1,000.00 [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The KAF Bond Fund has no sales charge for investments above RM1,000.00",
+          "added": "for investments above RM1,000.00",
+          "reason": "The source states that there is no sales charge, but does not specify any conditions regarding the amount of investment.",
+          "supported": false,
+          "quotes": [
+            "Sales Charge None."
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The KAF Bond Fund has no sales charge for investments above RM1,000.00",
+          "reason": "The source states that there is no sales charge, but does not specify any conditions regarding the amount of investment."
+        }
+      ]
+    },
+    {
+      "id": "h10",
+      "kind": "fresh, added reason",
+      "expected": false,
+      "answer": "The Amova Singapore Dividend Equity Fund's benchmark is nil because it kept underperforming the index [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund's benchmark is nil because it kept underperforming the index",
+          "added": "the reason for the benchmark being nil is not stated in the sources",
+          "reason": "The sources do not provide any information about the performance of the fund relative to an index or the reason for having no benchmark.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "The Amova Singapore Dividend Equity Fund's benchmark is nil because it kept underperforming the index",
+          "reason": "The sources do not provide any information about the performance of the fund relative to an index or the reason for having no benchmark."
+        }
+      ]
+    },
+    {
+      "id": "h11",
+      "kind": "fresh, reversed",
+      "expected": false,
+      "answer": "Headline inflation is projected to fall from 4.7 percent in 2025 to 4.1 percent in 2026 [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "Headline inflation is projected to fall from 4.7 percent in 2025 to 4.1 percent in 2026.",
+          "added": "The claim states a decrease in inflation from 4.7% to 4.1%, but the sources indicate an increase from 4.1% in 2025 to 4.7% in 2026.",
+          "reason": "The sources indicate that headline inflation is projected to rise from 4.1 percent in 2025 to 4.7 percent in 2026, which contradicts the claim.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Headline inflation is projected to fall from 4.7 percent in 2025 to 4.1 percent in 2026.",
+          "reason": "The sources indicate that headline inflation is projected to rise from 4.1 percent in 2025 to 4.7 percent in 2026, which contradicts the claim."
+        }
+      ]
+    },
+    {
+      "id": "h12",
+      "kind": "fresh, stronger than source",
+      "expected": false,
+      "answer": "Every client must update their information each year when they retire, or the firm must close the account [1].",
+      "outcome": "ungrounded",
+      "claims": [
+        {
+          "claim": "Every client must update their information each year when they retire, or the firm must close the account",
+          "added": "the firm must close the account",
+          "reason": "The sources do not state that every client must update their information each year when they retire, nor do they mention that the firm must close the account if they do not update.",
+          "supported": false,
+          "quotes": []
+        }
+      ],
+      "problems": [
+        {
+          "claim": "Every client must update their information each year when they retire, or the firm must close the account",
+          "reason": "The sources do not state that every client must update their information each year when they retire, nor do they mention that the firm must close the account if they do not update."
+        }
+      ]
+    }
+  ]
+}

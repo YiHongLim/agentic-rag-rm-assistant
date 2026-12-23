@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "passed": "8/8",
+    "right_link": "8/8",
+    "right_answer": "8/8",
+    "avg_seconds": 9.9
+  },
+  "records": [
+    {
+      "id": "n01",
+      "question": "Which fund did Client Birch buy most recently, and what is its annual management fee?",
+      "route": "both",
+      "links": [
+        "KAF Bond Fund"
+      ],
+      "sql": "SELECT i.name AS fund_name, t.trade_date AS purchase_date FROM transactions AS t JOIN portfolios AS p ON t.portfolio_id = p.portfolio_id JOIN clients AS c ON p.client_id = c.client_id JOIN instruments AS i ON t.instrument_id = i.instrument_id WHERE c.name LIKE '%Birch%' AND t.side = 'BUY' AND i.asset_class LIKE '%Fund' ORDER BY t.trade_date DESC LIMIT 1",
+      "text": "From the client database:\nfund_name | purchase_date\nKAF Bond Fund | 2026-09-16\n\nFrom the documents:\nKAF Bond Fund: The annual management fee of KAF Bond Fund is 0.40% per annum of Net Asset Value (NAV) [1].",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 9.86
+    },
+    {
+      "id": "n02",
+      "question": "For the fund that Client Juniper holds the most of, what is the management fee?",
+      "route": "both",
+      "links": [
+        "Principal Global Multi Asset Income Fund"
+      ],
+      "sql": "SELECT i.name AS fund_name, SUM(h.market_value_chf) AS total_value FROM clients AS c JOIN portfolios AS p ON c.client_id = p.client_id JOIN holdings AS h ON p.portfolio_id = h.portfolio_id JOIN instruments AS i ON h.instrument_id = i.instrument_id WHERE c.name LIKE '%Juniper%' AND i.asset_class LIKE '%Fund%' GROUP BY i.name ORDER BY total_value DESC LIMIT 1",
+      "text": "From the client database:\nfund_name | total_value\nPrincipal Global Multi Asset Income Fund | 824,000.00\n\nFrom the documents:\nPrincipal Global Multi Asset Income Fund: The management fee of the Principal Global Multi Asset Income Fund is up to 1.80% per annum of the NAV of the Fund [1].",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 10.61
+    },
+    {
+      "id": "n03",
+      "question": "What three-year return did the fund Client Orchid holds the most of achieve?",
+      "route": "both",
+      "links": [
+        "Eastspring Investments Global Equity Fund"
+      ],
+      "sql": "SELECT i.name AS fund_name, SUM(h.market_value_chf) AS total_value FROM clients AS c JOIN portfolios AS p ON c.client_id = p.client_id JOIN holdings AS h ON p.portfolio_id = h.portfolio_id JOIN instruments AS i ON h.instrument_id = i.instrument_id WHERE c.name LIKE '%Orchid%' AND i.asset_class LIKE '%Fund%' GROUP BY i.name ORDER BY total_value DESC LIMIT 1",
+      "text": "From the client database:\nfund_name | total_value\nEastspring Investments Global Equity Fund | 1,226,000.00\n\nFrom the documents:\nEastspring Investments Global Equity Fund: The Eastspring Investments Global Equity Fund achieved a three-year return of 54.65% as of 31 October 2026 [1].",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 10.62
+    },
+    {
+      "id": "n04",
+      "question": "How much of the fund Client Iris holds the most of is invested in financials?",
+      "route": "both",
+      "links": [
+        "Amova Singapore Dividend Equity Fund"
+      ],
+      "sql": "SELECT i.name AS fund_name, SUM(h.market_value_chf) AS total_value FROM clients AS c JOIN portfolios AS p ON c.client_id = p.client_id JOIN holdings AS h ON p.portfolio_id = h.portfolio_id JOIN instruments AS i ON h.instrument_id = i.instrument_id WHERE c.name LIKE '%Iris%' AND i.asset_class LIKE '%Fund%' GROUP BY i.name ORDER BY total_value DESC LIMIT 1",
+      "text": "From the client database:\nfund_name | total_value\nAmova Singapore Dividend Equity Fund | 825,000.00\n\nFrom the documents:\nAmova Singapore Dividend Equity Fund: The Amova Singapore Dividend Equity Fund has 31.8% of its investments allocated to the financials sector [1].",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 9.74
+    },
+    {
+      "id": "n05",
+      "question": "What do the funds held by Client Maple charge for management?",
+      "route": "both",
+      "links": [
+        "KAF Bond Fund",
+        "Eastspring Investments Global Equity Fund"
+      ],
+      "sql": "SELECT instruments.name AS fund_name FROM holdings JOIN portfolios ON holdings.portfolio_id = portfolios.portfolio_id JOIN clients ON portfolios.client_id = clients.client_id JOIN instruments ON holdings.instrument_id = instruments.instrument_id WHERE clients.name LIKE '%Maple%' AND instruments.asset_class LIKE '%Fund' LIMIT 100",
+      "text": "From the client database:\nfund_name\nKAF Bond Fund\nEastspring Investments Global Equity Fund\n\nFrom the documents:\nKAF Bond Fund: The annual management fee for the KAF Bond Fund is 0.40% per annum of the Net Asset Value (NAV) [1].\nEastspring Investments Global Equity Fund: The management fees charged by Eastspring Investments Global Equity Fund are up to 1.80% of the Fund's NAV per annum [11][12].",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 12.92
+    },
+    {
+      "id": "n06",
+      "question": "What is the minimum initial investment of the fund held by the fewest of our clients?",
+      "route": "both",
+      "links": [
+        "KAF Bond Fund"
+      ],
+      "sql": "SELECT instruments.name AS fund_name, COUNT(DISTINCT portfolios.client_id) AS client_count FROM holdings JOIN portfolios ON holdings.portfolio_id = portfolios.portfolio_id JOIN instruments ON holdings.instrument_id = instruments.instrument_id WHERE instruments.asset_class LIKE '%Fund' GROUP BY instruments.name ORDER BY client_count ASC LIMIT 1",
+      "text": "From the client database:\nfund_name | client_count\nKAF Bond Fund | 11\n\nFrom the documents:\nKAF Bond Fund: The minimum initial investment for the KAF Bond Fund is RM1,000.00 [1].",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 9.05
+    },
+    {
+      "id": "n07",
+      "question": "What is the management fee of the fund Client Poplar holds the most of?",
+      "route": "both",
+      "links": [],
+      "sql": "SELECT i.name AS fund_name, SUM(h.market_value_chf) AS total_value FROM clients AS c JOIN portfolios AS p ON c.client_id = p.client_id JOIN holdings AS h ON p.portfolio_id = h.portfolio_id JOIN instruments AS i ON h.instrument_id = i.instrument_id WHERE c.name LIKE '%Poplar%' AND i.asset_class LIKE '%Fund%' GROUP BY i.name ORDER BY total_value DESC LIMIT 1",
+      "text": "From the client database:\nNo matching records in the client database.\n\nFrom the documents:\nI did not search the documents, because the database did not return a fund or risk profile to look up.",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 6.06
+    },
+    {
+      "id": "n08",
+      "question": "What sales charge applies to the fund held by the largest number of our clients?",
+      "route": "both",
+      "links": [
+        "Amova Singapore Dividend Equity Fund"
+      ],
+      "sql": "SELECT instruments.name AS fund_name, COUNT(DISTINCT clients.client_id) AS client_count FROM holdings JOIN portfolios ON holdings.portfolio_id = portfolios.portfolio_id JOIN clients ON portfolios.client_id = clients.client_id JOIN instruments ON holdings.instrument_id = instruments.instrument_id WHERE instruments.asset_class LIKE '%Fund' GROUP BY instruments.name ORDER BY client_count DESC LIMIT 1",
+      "text": "From the client database:\nfund_name | client_count\nAmova Singapore Dividend Equity Fund | 15\n\nFrom the documents:\nAmova Singapore Dividend Equity Fund: The initial sales charge for the Amova Singapore Dividend Equity Fund is up to 5.00% [1].",
+      "link_ok": true,
+      "docs_ok": true,
+      "ok": true,
+      "seconds": 9.95
+    }
+  ]
+}

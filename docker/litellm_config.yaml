@@ -1,0 +1,28 @@
+# LiteLLM gateway settings, used by docker-compose.yml and by the local gateway in WSL (~/litellm/start.sh).
+# Keys are read from the environment, never written here.
+# The model name `rm-openai` is what LLM_MODEL points at. To switch model, change it here, not in the app.
+model_list:
+  - model_name: rm-openai
+    litellm_params:
+      model: openai/gpt-4o-mini          # reads OPENAI_API_KEY from the environment
+  - model_name: rm-backup                # first backup: another OpenAI model
+    litellm_params:
+      model: openai/gpt-4.1-mini
+  - model_name: rm-local                 # last backup: runs on this computer, so it works when OpenAI is down
+    litellm_params:
+      model: ollama_chat/llama3.1:8b
+      api_base: os.environ/OLLAMA_API_BASE
+      num_ctx: 16384                     # room for the 30 passages the reranker sorts
+
+router_settings:
+  num_retries: 1                         # try again once, then use the backups in order
+  fallbacks:
+    - rm-openai: ["rm-backup", "rm-local"]
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+
+litellm_settings:
+  callbacks: gateway_hooks.handler       # request log, daily spending limit, rate limit (gateway_hooks.py)
+  telemetry: false
+  drop_params: true                      # drop settings a model does not accept
