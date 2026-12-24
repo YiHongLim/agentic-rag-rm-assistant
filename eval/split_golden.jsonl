@@ -1,0 +1,10 @@
+{"id": "s01", "first": "docs", "question": "What's the KAF Bond Fund's strategy, and how much does Client Birch hold in it?", "sql_word": "birch", "docs_word": "strategy"}
+{"id": "s02", "first": "docs", "question": "What's the KAF Bond's strategy, and how much does Birch hold in it?", "sql_word": "birch", "docs_word": "strategy"}
+{"id": "s03", "first": "docs", "question": "What is the management fee of the Amova Singapore Dividend Equity Fund, and which client holds the most of it?", "sql_word": "client", "docs_word": "fee"}
+{"id": "s04", "first": "docs", "question": "What does ESMA say about reviewing risk profiles, and which clients have a Conservative risk profile?", "sql_word": "conservative", "docs_word": "esma"}
+{"id": "s05", "first": "docs", "question": "Tell me the benchmark of the Principal Global Multi Asset Income Fund and how many clients hold it.", "sql_word": "clients", "docs_word": "benchmark"}
+{"id": "s06", "first": "docs", "question": "What does the KAF Bond Fund invest in, and how much has Client Elm put into it?", "sql_word": "elm", "docs_word": "invest in"}
+{"id": "s07", "first": "sql", "question": "How much of the KAF Bond Fund does Client Birch hold, and if they sell it, how soon do they get the cash?", "sql_word": "how much", "docs_word": "how soon"}
+{"id": "s08", "first": "sql", "question": "How much does Client Birch hold in the KAF Bond Fund, and what is its strategy?", "sql_word": "birch", "docs_word": "strategy"}
+{"id": "s09", "first": "sql", "question": "Which clients have a Growth risk profile, and what does FINMA say about client segregation?", "sql_word": "growth", "docs_word": "finma"}
+{"id": "s10", "first": "docs", "question": "What is the management fee of the fund Client Hazel holds the most of?", "sql_word": "hazel", "docs_word": "fee", "chained": true}

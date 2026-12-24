@@ -52,7 +52,7 @@ python -m app.api.main            # terminal 1: API on 127.0.0.1:8000
 python -m app.ui.gradio_app       # terminal 2: screen on http://127.0.0.1:7860
 ```
 
-**Tests:** `pytest -q` runs 361 tests. They use a fake model, so they need no key. Two of them are skipped until the PDFs are downloaded and indexed.
+**Tests:** `pytest -q` runs 374 tests. They use a fake model, so they need no key. Two of them are skipped until the PDFs are downloaded and indexed.
 
 **Docker:** the Compose files are written, but they have not been built or run yet.
 

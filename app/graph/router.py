@@ -51,6 +51,15 @@ Question: What is the minimum investment of the fund Client Oak holds the least 
 {"sql": "Which fund does Client Oak hold the least of?", "docs": "What is the minimum initial investment of <RESULT>?"}"""
 MAX_PART_CHARS = 300
 
+# Who holds or traded something: only the database knows.
+_ASKS_WHO_HOLDS = re.compile(r"\b[Cc]lient [A-Z]\w+|\b(?:holds?|held|owns?|owned|bought|sold)\b")
+# Any sign that a question is about client data.
+_CLIENT_DATA = re.compile(
+    r"\b(?:clients?|portfolios?|holdings?|holds?|held|owns?|owned|bought|sold|buy|sell|trades?|transactions?|positions?|"
+    r"aum|assets under management|risk profiles?|mandates?|domiciled?|onboard\w*|relationship managers?|market value)\b",
+    re.IGNORECASE,
+)
+
 
 @dataclass(frozen=True)
 class Route:
@@ -103,13 +112,25 @@ def parse_split(raw: str, question: str) -> tuple[str, str]:
     return question, question
 
 
+def unswap(docs: str, sql: str) -> tuple[str, str]:
+    """Put the halves right if the model labelled them the wrong way round.
+
+    It does this when the documents part is asked first ("What is the fund's strategy, and how much does Client Birch
+    hold?"). Only a clear swap is changed: the documents half asks who holds something and the database half has no sign
+    of client data.
+    """
+    if "<RESULT>" not in docs and _ASKS_WHO_HOLDS.search(docs) and not _CLIENT_DATA.search(sql):
+        return sql, docs
+    return docs, sql
+
+
 def split_question(question: str) -> tuple[str, str]:
     """For a "both" question: (the part for the documents, the part for the database)."""
     try:
         raw = llm.complete(f"Question: {question}\n\nJSON:", system=SPLIT_PROMPT, temperature=0, max_tokens=150)
     except llm.LLMError:
         return question, question  # the question must not be lost because the model was unreachable
-    return parse_split(raw, question)
+    return unswap(*parse_split(raw, question))
 
 
 def _declined_advice() -> Route:

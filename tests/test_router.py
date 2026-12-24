@@ -1,3 +1,4 @@
+import json
 import pytest
 
 from app import llm
@@ -80,7 +81,7 @@ def test_routing_prompt_only_rejects_clearly_unrelated_questions():
 
 # ---------- splitting a "both" question into a data part and a documents part ----------
 
-from app.graph.router import parse_split, split_question  # noqa: E402
+from app.graph.router import parse_split, split_question, unswap  # noqa: E402
 
 Q = "Which clients hold the KAF Bond Fund, and what is its minimum initial investment?"
 
@@ -96,6 +97,27 @@ def test_parse_split_reads_both_parts():
 def test_parse_split_reads_json_inside_chatty_text():
     raw = 'Sure! ```json\n{"sql": "a?", "docs": "b?"}\n```'
     assert parse_split(raw, Q) == ("b?", "a?")
+
+
+STRATEGY, HOLDING = "What is the strategy of the KAF Bond Fund?", "How much of the KAF Bond Fund does Client Birch hold?"
+
+
+def test_swapped_halves_are_put_right():
+    assert unswap(HOLDING, STRATEGY) == (STRATEGY, HOLDING)
+    assert unswap("How much has Client Elm put into it?", "What does the KAF Bond Fund invest in?")[1].startswith("How much")
+    assert unswap("How much does Birch hold in the KAF Bond?", STRATEGY)[0] == STRATEGY
+
+
+@pytest.mark.parametrize("docs, sql", [
+    (STRATEGY, HOLDING),
+    ("If Client Birch sells the KAF Bond Fund, how soon do they get the cash?", HOLDING),  # both name the client
+    ("What does ESMA say about reviewing client risk profiles?", "Which clients have a Growth risk profile?"),
+    ("What does ESMA say about reviewing client risk profiles?", "Show Birch's details"),  # a rule about clients in general
+    ("How long must records be held under ESMA rules?", "What is Birch's AUM?"),
+    ("What is the management fee of <RESULT>?", "Which fund does Client Hazel hold the most of?"),
+])
+def test_halves_that_are_right_or_unclear_are_left_alone(docs, sql):
+    assert unswap(docs, sql) == (docs, sql)
 
 
 @pytest.mark.parametrize("raw", [
@@ -119,6 +141,9 @@ def test_split_question_makes_one_llm_call_and_falls_back_on_failure(monkeypatch
     monkeypatch.setattr(llm, "complete", fake)
     assert split_question(Q) == ("b?", "a?")
     assert len(calls) == 1 and Q in calls[0]
+
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: json.dumps({"sql": STRATEGY, "docs": HOLDING}))
+    assert split_question("What is its strategy, and how much does Client Birch hold?") == (STRATEGY, HOLDING)
 
     def broken(*args, **kwargs):
         raise llm.LLMError("down")

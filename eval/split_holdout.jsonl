@@ -1,0 +1,10 @@
+{"id": "h01", "first": "docs", "question": "What is the investment objective of the Eastspring Investments Global Equity Fund, and how much of it does Client Nettle own?", "sql_word": "nettle", "docs_word": "objective"}
+{"id": "h02", "first": "docs", "question": "What sales charge does the KAF Bond Fund have, and what is Client Maple's position in it?", "sql_word": "maple", "docs_word": "charge"}
+{"id": "h03", "first": "docs", "question": "How volatile is the Amova Singapore Dividend Equity Fund, and what is Client Hazel's total holding in it?", "sql_word": "hazel", "docs_word": "volatil"}
+{"id": "h04", "first": "docs", "question": "What did the IMF say about global growth, and which of our clients are domiciled in Singapore?", "sql_word": "singapore", "docs_word": "imf"}
+{"id": "h05", "first": "docs", "question": "Explain the Principal Global Multi Asset Income Fund's approach, then list the clients who hold it.", "sql_word": "clients", "docs_word": "approach"}
+{"id": "h06", "first": "docs", "question": "How often does the KAF Bond Fund pay out income, and did Client Rowan buy any of it?", "sql_word": "rowan", "docs_word": "income"}
+{"id": "h07", "first": "docs", "question": "What does ESMA require for product governance, and which mandate type does Client Iris have?", "sql_word": "iris", "docs_word": "esma"}
+{"id": "h08", "first": "sql", "question": "What is Client Larch's total AUM, and what does ESMA say about suitability reports?", "sql_word": "larch", "docs_word": "esma"}
+{"id": "h09", "first": "sql", "question": "How many clients hold the Eastspring Investments Global Equity Fund, and what is its minimum initial investment?", "sql_word": "how many", "docs_word": "minimum"}
+{"id": "h10", "first": "docs", "question": "What is the trustee fee of the fund Client Rowan has the most money in?", "sql_word": "rowan", "docs_word": "fee", "chained": true}
